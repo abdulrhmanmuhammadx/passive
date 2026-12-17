@@ -1,0 +1,10509 @@
+#LyX 2.3 created this file. For more info see http://www.lyx.org/
+\lyxformat 544
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass revtex4-2
+\begin_preamble
+
+
+\usepackage{amsthm}\usepackage{tabularx}
+\usepackage{xcolor}
+
+
+\newtheorem{proposition}{Proposition}\newtheorem{theorem}{Theorem}
+
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\ee}{\mathrm{e}}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\normord}[1]{:\!#1\!:}
+\end_preamble
+\options aps,prd,superscriptaddress,nofootinbib,floatfix
+\use_default_options false
+\begin_modules
+theorems-ams
+\end_modules
+\maintain_unincluded_children false
+\language english
+\language_package none
+\inputencoding auto
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize default
+\spacing single
+\use_hyperref true
+\pdf_bookmarks false
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks false
+\pdf_pdfborder false
+\pdf_colorlinks true
+\pdf_backref section
+\pdf_pdfusetitle false
+\pdf_quoted_options "linkcolor=blue,citecolor=blue,urlcolor=blue"
+\papersize default
+\use_geometry false
+\use_package amsmath 2
+\use_package amssymb 2
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 2
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 0
+\use_minted 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 2
+\papersides 1
+\paperpagestyle default
+\tracking_changes false
+\output_changes false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Directional Anisotropy, Curvature-Coupling Dependence, and Vacuum-to-Thermal
+ Regimes of Smeared Passive Tidal Curvature Fluctuations from a Quantum
+ Scalar Field
+\end_layout
+
+\begin_layout Author
+[Author Name]
+\end_layout
+
+\begin_layout Author Email
+[author@institution.edu]
+\end_layout
+
+\begin_layout Affiliation
+[Department / Institution, City, Country]
+\end_layout
+
+\begin_layout Date
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+today
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Abstract
+We analyze passive tidal curvature fluctuations induced at leading order
+ 
+\begin_inset Formula $O(G^{2})$
+\end_inset
+
+ by a free real quantum scalar field of mass 
+\begin_inset Formula $m\ge0$
+\end_inset
+
+ and curvature coupling 
+\begin_inset Formula $\xi$
+\end_inset
+
+ in Minkowski spacetime, in both the vacuum and thermal equilibrium states.
+ Starting from the distributional stress-energy commutator 
+\begin_inset Formula $[T_{\mu\nu}^{(\xi)}(x),T_{\rho\sigma}^{(\xi)}(y)]$
+\end_inset
+
+ and its symmetric noise kernel, we project the linearized Riemann tensor
+ onto the tidal tensor 
+\begin_inset Formula $\mathcal{E}_{ij}\equiv R_{0i0j}^{(1)}$
+\end_inset
+
+ of a static observer and derive a smeared displacement observable from
+ a finite-size damped-oscillator detector model.
+ In the vacuum (
+\begin_inset Formula $T_{\mathrm{th}}=0$
+\end_inset
+
+), we obtain three results: (i) as 
+\begin_inset Formula $m\to0^{+}$
+\end_inset
+
+, the directional variance ratio satisfies 
+\begin_inset Formula $\sigma_{\parallel}^{2}/\sigma_{\perp}^{2}=3$
+\end_inset
+
+ for any isotropic spatial profile and admissible temporal response if and
+ only if 
+\begin_inset Formula $(1-6\xi)^{2}=1$
+\end_inset
+
+ (
+\begin_inset Formula $\xi\in\{0,1/3\}$
+\end_inset
+
+), whereas universality breaks for general 
+\begin_inset Formula $\xi$
+\end_inset
+
+ (varying from 
+\begin_inset Formula $4/3$
+\end_inset
+
+ to 
+\begin_inset Formula $96/67$
+\end_inset
+
+ at conformal coupling 
+\begin_inset Formula $\xi=1/6$
+\end_inset
+
+); (ii) for 
+\begin_inset Formula $mT\gg1$
+\end_inset
+
+, threshold suppression is governed by temporal resolution 
+\begin_inset Formula $T$
+\end_inset
+
+ rather than spatial width 
+\begin_inset Formula $\sigma$
+\end_inset
+
+, with spin-0 longitudinal and spin-2 transverse dominance for 
+\begin_inset Formula $\xi\neq1/4$
+\end_inset
+
+; and (iii) for 
+\begin_inset Formula $T\ll\sigma$
+\end_inset
+
+ with 
+\begin_inset Formula $mT\lesssim1$
+\end_inset
+
+, large 
+\begin_inset Formula $m\sigma\gg1$
+\end_inset
+
+ leaves a power-law variance 
+\begin_inset Formula $\propto L^{2}G^{2}/(\sigma^{3}T)$
+\end_inset
+
+.
+ At finite temperature (
+\begin_inset Formula $T_{\mathrm{th}}>0$
+\end_inset
+
+), the spacelike Landau-scattering channel (
+\begin_inset Formula $s<0$
+\end_inset
+
+) opens without light-cone pinch singularities.
+ In the high-temperature regime 
+\begin_inset Formula $T_{\mathrm{th}}\gg\sigma^{-1},T^{-1},m$
+\end_inset
+
+, the tidal vertex factorizes into a unit-norm rank-1 matrix 
+\begin_inset Formula $\mathcal{V}_{ij}/s=E^{2}\hat{w}_{i}\hat{w}_{j}+O(kE)$
+\end_inset
+
+ independently of 
+\begin_inset Formula $\omega/|\mathbf{k}|$
+\end_inset
+
+, universally restoring 
+\begin_inset Formula $\sigma_{\parallel}^{2}/\sigma_{\perp}^{2}\to3$
+\end_inset
+
+ for all 
+\begin_inset Formula $(m,\xi,\tau)$
+\end_inset
+
+ and yielding the closed-form scaling 
+\begin_inset Formula $\sigma_{\perp}^{2}=\frac{1}{3}\sigma_{\parallel}^{2}\simeq\frac{16\pi^{5/2}}{225}L^{2}G^{2}T^{4}T_{\mathrm{th}}^{5}/(\sigma^{2}\sqrt{\sigma^{2}+T^{2}})$
+\end_inset
+
+.
+ Evaluating an underdamped resonant detector (
+\begin_inset Formula $\Omega_{0},Q$
+\end_inset
+
+) reveals a sharp anisotropy peak just above the pair-creation threshold
+ 
+\begin_inset Formula $\Omega_{0}\gtrsim2m$
+\end_inset
+
+ for all 
+\begin_inset Formula $\xi\neq1/4$
+\end_inset
+
+ that disappears identically at the threshold-cancellation point 
+\begin_inset Formula $\xi=1/4$
+\end_inset
+
+.
+ Testing a causal 
+\begin_inset Formula $C^{2}$
+\end_inset
+
+ power-law filter separates these kernel properties from Gaussian window
+ artifacts, and 
+\begin_inset Formula $(+,-,-,-)$
+\end_inset
+
+ sign consistency with the closed-time-path Einstein–Langevin equation is
+ verified explicitly.
+ 
+\end_layout
+
+\begin_layout Section
+Introduction, Physical Scope, and Prior-Art Boundaries
+\end_layout
+
+\begin_layout Standard
+Quantum fluctuations of the stress-energy tensor act as an unavoidable source
+ of induced (
+\begin_inset Quotes eld
+\end_inset
+
+passive
+\begin_inset Quotes erd
+\end_inset
+
+) spacetime geometry fluctuations, distinct from 
+\begin_inset Quotes eld
+\end_inset
+
+active
+\begin_inset Quotes erd
+\end_inset
+
+ fluctuations arising from the quantization of free gravitons
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "FordWu2003,KuoFord1993"
+literal "false"
+
+\end_inset
+
+.
+ Within the framework of stochastic semiclassical gravity
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "CalzettaHu1994,CamposVerdaguer1996,HuRouraVerdaguer2004,HuVerdaguer2008,HuVerdaguer2020"
+literal "false"
+
+\end_inset
+
+, the two-point noise kernel of a scalar stress tensor on Minkowski spacetime
+ and its decomposition into spin-2 and spin-0 sectors were established by
+ Martín and Verdaguer
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "MartinVerdaguer2000"
+literal "false"
+
+\end_inset
+
+ and analyzed in cosmological bounds by Afshordi and Nelson
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "AfshordiNelson2016"
+literal "false"
+
+\end_inset
+
+.
+ Operational signatures of passive fluctuations on geodesic focusing and
+ flux dispersion have been studied by Borgman and Ford
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "BorgmanFord2004"
+literal "false"
+
+\end_inset
+
+ and Wu and Ford
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "WuFord1999"
+literal "false"
+
+\end_inset
+
+, while the microlocal distributional foundations of Wick polynomials rest
+ on the work of Radzikowski
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Radzikowski1996"
+literal "false"
+
+\end_inset
+
+, Brunetti, Fredenhagen, and Köhler
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "BFK1996"
+literal "false"
+
+\end_inset
+
+, and Hollands and Wald
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "HollandsWald2001"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+To delineate the boundary with closely related work, we note four complementary
+ lines of investigation (summarized in Table
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:prior_art"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+).
+ First, covariant stress-tensor and curvature two-point functions in Minkowski
+ and de Sitter spacetimes—including one-loop matter corrections to the Riemann
+ correlator—have been studied by Martín and Verdaguer
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "MartinVerdaguer2000"
+literal "false"
+
+\end_inset
+
+, Fröb
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Frob2013"
+literal "false"
+
+\end_inset
+
+, and Fröb, Roura, and Verdaguer
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "FrobRouraVerdaguer2014"
+literal "false"
+
+\end_inset
+
+, focusing primarily on conformal fields (
+\begin_inset Formula $\xi=1/6$
+\end_inset
+
+) or covariant bitensors rather than the fixed-observer directional decompositio
+n (
+\begin_inset Formula $\sigma_{\parallel}^{2}$
+\end_inset
+
+ vs.
+\begin_inset space \space{}
+\end_inset
+
+
+\begin_inset Formula $\sigma_{\perp}^{2}$
+\end_inset
+
+) for general 
+\begin_inset Formula $(m,\xi)$
+\end_inset
+
+.
+ Second, passive stress-tensor effects on timelike geodesic deviation in
+ flat space were examined by Drago and Pinamonti
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "DragoPinamonti2014"
+literal "false"
+
+\end_inset
+
+, who focused on probability distributions and geodesic-collapse estimates
+ rather than the closed-form tidal kernel 
+\begin_inset Formula $\widehat{N}_{ij,kl}^{(\mathcal{E})}(k;\xi)$
+\end_inset
+
+ or mass-time anisotropy regimes.
+ Third, geodesic-deviation and tidal-force fluctuations driven by active
+ free-graviton noise have been analyzed by Vieira, Ford, and Bezerra
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "VieiraFordBezerra2018"
+literal "false"
+
+\end_inset
+
+ and Cho and Hu
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ChoHu2023"
+literal "false"
+
+\end_inset
+
+, while Freidel and Oberfrank
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "FreidelOberfrank2026"
+literal "false"
+
+\end_inset
+
+ recently evaluated Michelson interferometer time-delay power spectra for
+ both intrinsic gravitons (vacuum, thermal, and squeezed) and an induced
+ massless vacuum scalar field; however, they do not examine fixed-observer
+ directional tidal anisotropy (
+\begin_inset Formula $\sigma_{\parallel}^{2}/\sigma_{\perp}^{2}$
+\end_inset
+
+), massive or non-minimally coupled scalars 
+\begin_inset Formula $(m,\xi)$
+\end_inset
+
+, or finite-temperature Landau scattering (
+\begin_inset Formula $T_{\mathrm{th}}>0$
+\end_inset
+
+).
+ Fourth, at finite temperature, thermal stress-energy noise and dissipation
+ kernels in stochastic gravity were derived by Campos and Hu
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "CamposHu1998"
+literal "false"
+
+\end_inset
+
+, and thermal stress-energy correlators governing on-shell (
+\begin_inset Formula $s=0$
+\end_inset
+
+) gravitational-wave emission from relativistic plasmas were analyzed by
+ Ghiglieri and Laine
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "GhiglieriLaine2015"
+literal "false"
+
+\end_inset
+
+ and Ghiglieri 
+\emph on
+et al.
+\emph default
+
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Ghiglieri2020"
+literal "false"
+
+\end_inset
+
+.
+ In contrast, we evaluate the 
+\emph on
+off-shell
+\emph default
+ spacelike (
+\begin_inset Formula $s<0$
+\end_inset
+
+) Landau-scattering tidal fluctuations of a free scalar field and identify
+ the rank-1 factorization mechanism governing their directional anisotropy.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement !t
+wide true
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+centering
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Positioning of the present work relative to closely related prior literature.
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "tab:prior_art"
+
+\end_inset
+
+ 
+\size footnotesize
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+begin{tabularx}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+textwidth
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+{
+\end_layout
+
+\end_inset
+
+@
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+{}
+\end_layout
+
+\end_inset
+
+lXX@
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+{}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+}
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+toprule
+\end_layout
+
+\end_inset
+
+ 
+\series bold
+Prior Work
+\series default
+ & 
+\series bold
+Primary Scope
+\series default
+ & 
+\series bold
+Distinction in Present Work
+\series default
+ 
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+midrule
+\end_layout
+
+\end_inset
+
+ Martín & Verdaguer
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "MartinVerdaguer2000"
+literal "false"
+
+\end_inset
+
+; Fröb
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Frob2013"
+literal "false"
+
+\end_inset
+
+; Fröb 
+\emph on
+et al.
+\emph default
+
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "FrobRouraVerdaguer2014"
+literal "false"
+
+\end_inset
+
+ & Covariant stress-tensor noise kernel and conformal (
+\begin_inset Formula $\xi=1/6$
+\end_inset
+
+) Riemann correlators.
+ & Fixed-observer tidal projection 
+\begin_inset Formula $\widehat{N}_{ij,kl}^{(\mathcal{E})}(k;\xi)$
+\end_inset
+
+ for general 
+\begin_inset Formula $(m,\xi)$
+\end_inset
+
+ with explicit 
+\begin_inset Formula $(\sigma_{\parallel}^{2},\sigma_{\perp}^{2})$
+\end_inset
+
+ decomposition.
+ 
+\begin_inset Newline newline
+\end_inset
+
+ Drago & Pinamonti
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "DragoPinamonti2014"
+literal "false"
+
+\end_inset
+
+ & Passive 
+\begin_inset Formula $T_{ab}$
+\end_inset
+
+ fluctuations on geodesic deviation and collapse probabilities.
+ & Closed-form tidal anisotropy ratio 
+\begin_inset Formula $\sigma_{\parallel}^{2}/\sigma_{\perp}^{2}$
+\end_inset
+
+, coupling condition for 
+\begin_inset Formula $3:1$
+\end_inset
+
+ symmetry, and 
+\begin_inset Formula $(m,T,\sigma)$
+\end_inset
+
+ regimes.
+ 
+\begin_inset Newline newline
+\end_inset
+
+ Vieira 
+\emph on
+et al.
+\emph default
+
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "VieiraFordBezerra2018"
+literal "false"
+
+\end_inset
+
+; Cho & Hu
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ChoHu2023"
+literal "false"
+
+\end_inset
+
+ & Active free-graviton geodesic deviation and worldline tidal noise.
+ & Passive matter-induced 
+\begin_inset Formula $O(G^{2})$
+\end_inset
+
+ channel with spin-0 trace sector (
+\begin_inset Formula $\xi\neq1/6,1/4$
+\end_inset
+
+) and detector-response analysis.
+ 
+\begin_inset Newline newline
+\end_inset
+
+ Freidel & Oberfrank
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "FreidelOberfrank2026"
+literal "false"
+
+\end_inset
+
+ & Interferometer time-delay spectra (intrinsic gravitons + massless vacuum
+ scalar).
+ & Fixed-observer directional anisotropy 
+\begin_inset Formula $\sigma_{\parallel}^{2}/\sigma_{\perp}^{2}$
+\end_inset
+
+ for general 
+\begin_inset Formula $(m,\xi)$
+\end_inset
+
+, resonant threshold peak, and thermal 
+\begin_inset Formula $T_{\mathrm{th}}>0$
+\end_inset
+
+ Landau channel.
+ 
+\begin_inset Newline newline
+\end_inset
+
+ Campos & Hu
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "CamposHu1998"
+literal "false"
+
+\end_inset
+
+; Ghiglieri & Laine
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "GhiglieriLaine2015,Ghiglieri2020"
+literal "false"
+
+\end_inset
+
+ & Thermal CTP noise/dissipation kernels and on-shell (
+\begin_inset Formula $s=0$
+\end_inset
+
+) thermal GW emission.
+ & Off-shell (
+\begin_inset Formula $s<0$
+\end_inset
+
+) Landau tidal fluctuations, rank-1 vertex factorization 
+\begin_inset Formula $\mathcal{V}_{ij}/s\simeq E^{2}\hat{w}_{i}\hat{w}_{j}$
+\end_inset
+
+, and 
+\begin_inset Formula $3:1$
+\end_inset
+
+ restoration.
+ 
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+bottomrule
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{tabularx}
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Core Contributions of This Work
+\end_layout
+
+\begin_layout Standard
+Building on these foundations in a unified, self-contained 
+\begin_inset Formula $(+,-,-,-)$
+\end_inset
+
+ operator formalism—retained in full to eliminate sign ambiguities across
+ the stochastic-gravity literature—the present work contributes four specific
+ results: 
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+setlength{
+\backslash
+itemsep}{1pt}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+setlength{
+\backslash
+parskip}{0pt}
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Enumerate
+A closed-form, gauge-invariant 
+\series bold
+fixed-observer tidal noise kernel
+\series default
+ 
+\begin_inset Formula $\widehat{N}_{ij,kl}^{(\mathcal{E})}(k;\xi)$
+\end_inset
+
+ for arbitrary mass 
+\begin_inset Formula $m\ge0$
+\end_inset
+
+ and curvature coupling 
+\begin_inset Formula $\xi$
+\end_inset
+
+, with explicit decomposition into longitudinal (
+\begin_inset Formula $\sigma_{\parallel}^{2}$
+\end_inset
+
+) and transverse (
+\begin_inset Formula $\sigma_{\perp}^{2}$
+\end_inset
+
+) smeared variances.
+ 
+\end_layout
+
+\begin_layout Enumerate
+A 
+\series bold
+universal 
+\begin_inset Formula $SO(3)$
+\end_inset
+
+ total-symmetry theorem
+\series default
+ proving that 
+\begin_inset Formula $\sigma_{\parallel}^{2}/\sigma_{\perp}^{2}=3$
+\end_inset
+
+ holds identically in the 
+\begin_inset Formula $m\to0^{+}$
+\end_inset
+
+ limit for any isotropic spatial smearing and any convergent temporal response
+ precisely at 
+\begin_inset Formula $\xi=0$
+\end_inset
+
+ and 
+\begin_inset Formula $\xi=1/3$
+\end_inset
+
+, alongside exact analytic formulas showing how universality breaks for
+ general 
+\begin_inset Formula $\xi$
+\end_inset
+
+ (in particular conformal coupling 
+\begin_inset Formula $\xi=1/6$
+\end_inset
+
+).
+ 
+\end_layout
+
+\begin_layout Enumerate
+A 
+\series bold
+three-regime mass-time analysis
+\series default
+ (
+\begin_inset Formula $m\to0^{+}$
+\end_inset
+
+, 
+\begin_inset Formula $mT\gg1$
+\end_inset
+
+, and 
+\begin_inset Formula $T\ll\sigma$
+\end_inset
+
+ with 
+\begin_inset Formula $mT\lesssim1$
+\end_inset
+
+), demonstrating that temporal resolution 
+\begin_inset Formula $T$
+\end_inset
+
+ alone controls the pair-creation threshold 
+\begin_inset Formula $2m$
+\end_inset
+
+ and exposing a directional spin-0/spin-2 dominance split at 
+\begin_inset Formula $mT\gg1$
+\end_inset
+
+ for all 
+\begin_inset Formula $\xi\neq1/4$
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Enumerate
+A 
+\series bold
+detector-response and window-sensitivity analysis
+\series default
+ deriving the Gaussian benchmark (quasistatic limit), the causal 
+\begin_inset Formula $C^{2}$
+\end_inset
+
+ power-law filter (critical damping), and an underdamped resonant detector
+ from a single damped-oscillator model—uncovering a resonant anisotropy
+ peak just above 
+\begin_inset Formula $\Omega_{0}=2m$
+\end_inset
+
+ for all 
+\begin_inset Formula $\xi\neq1/4$
+\end_inset
+
+ that vanishes identically at 
+\begin_inset Formula $\xi=1/4$
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Enumerate
+A 
+\series bold
+thermal-state extension (
+\begin_inset Formula $T_{\mathrm{th}}>0$
+\end_inset
+
+)
+\series default
+ incorporating the spacelike Landau-scattering channel (
+\begin_inset Formula $s<0$
+\end_inset
+
+), proving that thermal scattering universally restores 
+\begin_inset Formula $\sigma_{\parallel}^{2}/\sigma_{\perp}^{2}\to3$
+\end_inset
+
+ for all 
+\begin_inset Formula $(m,\xi,\tau)$
+\end_inset
+
+ and obeys a closed-form fifth-power thermal law 
+\begin_inset Formula $\propto T_{\mathrm{th}}^{5}$
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Subsection
+Physical Validity Regime: Isolated 
+\begin_inset Formula $O(G^{2})$
+\end_inset
+
+ Channel vs.
+\begin_inset space \space{}
+\end_inset
+
+Active Gravitons
+\end_layout
+
+\begin_layout Standard
+A rigorous statement of the graviton state and perturbative validity is
+ essential.
+ Throughout this work we take the free graviton field 
+\begin_inset Formula $\bar{h}_{\mu\nu}^{\mathrm{hom}}$
+\end_inset
+
+ to be in the Minkowski vacuum (so that no squeezed or thermal graviton
+ background is assumed).
+ In this state, active fluctuations of free gravitons yield a smeared tidal
+ displacement variance at first order in Newton's constant, 
+\begin_inset Formula $\sigma_{\mathrm{active}}^{2}\sim L^{2}\ell_{\mathrm{P}}^{2}/\sigma^{2}$
+\end_inset
+
+ (with 
+\begin_inset Formula $\ell_{\mathrm{P}}\equiv\sqrt{G}$
+\end_inset
+
+ in natural units 
+\begin_inset Formula $\hbar=c=1$
+\end_inset
+
+), whereas the passive vacuum variance induced by 
+\begin_inset Formula $N$
+\end_inset
+
+ scalar fields scales at second order, 
+\begin_inset Formula $\sigma_{\mathrm{passive}}^{2}\sim NL^{2}\ell_{\mathrm{P}}^{4}/(\sigma^{3}T)$
+\end_inset
+
+.
+ Overcoming active vacuum gravitons therefore requires 
+\begin_inset Formula $N\ell_{\mathrm{P}}^{2}/(\sigma T)\gtrsim1$
+\end_inset
+
+—precisely the species scale 
+\begin_inset Formula $\Lambda_{\mathrm{sp}}\sim M_{\mathrm{P}}/\sqrt{N}$
+\end_inset
+
+ at which one-loop graviton self-energy corrections of order 
+\begin_inset Formula $O(NG^{3})$
+\end_inset
+
+ become 
+\begin_inset Formula $O(1)$
+\end_inset
+
+ and the bare retarded propagator 
+\begin_inset Formula $G_{\mathrm{ret}}$
+\end_inset
+
+ breaks down.
+\end_layout
+
+\begin_layout Standard
+Consequently, we do 
+\emph on
+not
+\emph default
+ invoke a large-
+\begin_inset Formula $N$
+\end_inset
+
+ argument to claim dominance of vacuum passive fluctuations over free gravitons
+ under a bare propagator.
+ Rather, our calculation is strictly valid in the clean perturbative regime
+ 
+\begin_inset Formula $\sigma,T\gg\ell_{\mathrm{P}}\sqrt{N}$
+\end_inset
+
+ as an 
+\series bold
+exact isolation of the matter-induced 
+\begin_inset Formula $O(G^{2})$
+\end_inset
+
+ channel
+\series default
+.
+ This channel is gauge-invariant and physically distinguishable from free
+ gravitons—whose active tidal noise kernel is purely transverse-traceless
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "VieiraFordBezerra2018,ChoHu2023"
+literal "false"
+
+\end_inset
+
+—because it carries a spin-0 scalar sector and depends explicitly on 
+\begin_inset Formula $(m,\xi)$
+\end_inset
+
+; moreover, it provides the exact vacuum baseline upon which excited or
+ thermal states—where passive fluctuations genuinely dominate
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "BorgmanFord2004"
+literal "false"
+
+\end_inset
+
+—are constructed.
+\end_layout
+
+\begin_layout Subsection
+Conventions and Symbol Registry
+\end_layout
+
+\begin_layout Standard
+Throughout this paper we use natural units 
+\begin_inset Formula $\hbar=c=1$
+\end_inset
+
+, signature 
+\begin_inset Formula $\eta_{\mu\nu}=\mathrm{diag}(+1,-1,-1,-1)$
+\end_inset
+
+, flat d'Alembertian 
+\begin_inset Formula $\Box=\eta^{\mu\nu}\partial_{\mu}\partial_{\nu}=\partial_{0}^{2}-\nabla^{2}$
+\end_inset
+
+, Riemann convention 
+\begin_inset Formula $R^{\lambda}{}_{\nu\rho\sigma}=\partial_{\rho}\Gamma_{\sigma\nu}^{\lambda}-\partial_{\sigma}\Gamma_{\rho\nu}^{\lambda}+\Gamma\Gamma$
+\end_inset
+
+, Einstein–Hilbert action 
+\begin_inset Formula $S_{\mathrm{EH}}=-\frac{1}{16\pi G}\int\dd^{4}x\sqrt{-g}\,R$
+\end_inset
+
+, and stress tensor 
+\begin_inset Formula $T^{ab}=-\frac{2}{\sqrt{-g}}\frac{\delta S_{m}}{\delta g_{ab}}$
+\end_inset
+
+.
+ Key symbols are summarized in Table
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:symbols"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement !t
+wide true
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+centering
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Canonical symbol and convention registry (
+\begin_inset Formula $\hbar=c=1$
+\end_inset
+
+, signature 
+\begin_inset Formula $(+,-,-,-)$
+\end_inset
+
+).
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "tab:symbols"
+
+\end_inset
+
+ 
+\size footnotesize
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+begin{tabularx}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+textwidth
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+{
+\end_layout
+
+\end_inset
+
+@
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+{}
+\end_layout
+
+\end_inset
+
+lXc@
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+{}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+}
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+toprule
+\end_layout
+
+\end_inset
+
+ 
+\series bold
+Symbol
+\series default
+ & 
+\series bold
+Mathematical / Physical Definition
+\series default
+ & 
+\series bold
+Mass Dim.
+
+\series default
+ 
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+midrule
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Formula $\phi(x),\,m,\,\xi$
+\end_inset
+
+ & Free real scalar field satisfying 
+\begin_inset Formula $(\Box+m^{2})\phi=0$
+\end_inset
+
+, curvature coupling 
+\begin_inset Formula $\xi$
+\end_inset
+
+; 
+\begin_inset Formula $\alpha\equiv(1-6\xi)^{2}$
+\end_inset
+
+ & 
+\begin_inset Formula $+1,\,+1,\,0$
+\end_inset
+
+ 
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset Formula $z^{\mu},\,\dd\mu_{m}(p)$
+\end_inset
+
+ & Separation 
+\begin_inset Formula $z^{\mu}\equiv x^{\mu}-y^{\mu}$
+\end_inset
+
+; Lorentz-invariant measure 
+\begin_inset Formula $\frac{\dd^{3}\mathbf{p}}{(2\pi)^{3}2E_{\mathbf{p}}}$
+\end_inset
+
+, 
+\begin_inset Formula $E_{\mathbf{p}}=\sqrt{\mathbf{p}^{2}+m^{2}}$
+\end_inset
+
+ & 
+\begin_inset Formula $-1,\,+2$
+\end_inset
+
+ 
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset Formula $W(z),\,\Delta(z)$
+\end_inset
+
+ & Wightman function 
+\begin_inset Formula $\langle0|\phi(x)\phi(y)|0\rangle$
+\end_inset
+
+; Pauli–Jordan commutator 
+\begin_inset Formula $[\phi(x),\phi(y)]=\ii\Delta(z)\one$
+\end_inset
+
+ & 
+\begin_inset Formula $+2,\,+2$
+\end_inset
+
+ 
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset Formula $T_{\mu\nu}^{(\xi)}(x)$
+\end_inset
+
+ & Normal-ordered improved stress-energy tensor at coupling 
+\begin_inset Formula $\xi$
+\end_inset
+
+ & 
+\begin_inset Formula $+4$
+\end_inset
+
+ 
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset Formula $Q,\,C,\,N^{T}$
+\end_inset
+
+ & 
+\begin_inset Formula $Q=\langle0|T(x)T(y)|0\rangle$
+\end_inset
+
+, central commutator 
+\begin_inset Formula $C(z)=Q(z)-Q(-z)$
+\end_inset
+
+, noise 
+\begin_inset Formula $N^{T}=\frac{1}{2}[Q(z)+Q(-z)]$
+\end_inset
+
+ & 
+\begin_inset Formula $+8$
+\end_inset
+
+ 
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset Formula $s,\,\beta(s)$
+\end_inset
+
+ & Invariant momentum squared 
+\begin_inset Formula $s\equiv k^{2}=(k^{0})^{2}-\mathbf{k}^{2}$
+\end_inset
+
+; threshold factor 
+\begin_inset Formula $\beta(s)\equiv\sqrt{1-4m^{2}/s}$
+\end_inset
+
+ & 
+\begin_inset Formula $+2,\,0$
+\end_inset
+
+ 
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset Formula $\kappa,\,\bar{h}_{\mu\nu}$
+\end_inset
+
+ & Coupling 
+\begin_inset Formula $\kappa\equiv16\pi G$
+\end_inset
+
+; trace-reversed metric perturbation 
+\begin_inset Formula $\bar{h}_{\mu\nu}=h_{\mu\nu}-\frac{1}{2}\eta_{\mu\nu}h$
+\end_inset
+
+ & 
+\begin_inset Formula $-2,\,0$
+\end_inset
+
+ 
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset Formula $\mathcal{E}_{ij},\,A_{ij}(k)$
+\end_inset
+
+ & Fixed-observer tidal tensor 
+\begin_inset Formula $\mathcal{E}_{ij}\equiv R_{0i0j}^{(1)}$
+\end_inset
+
+; spatial projector 
+\begin_inset Formula $A_{ij}(k)\equiv k_{0}^{2}\delta_{ij}-k_{i}k_{j}$
+\end_inset
+
+ & 
+\begin_inset Formula $+2,\,+2$
+\end_inset
+
+ 
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset Formula $\mathbb{P}_{ij,kl}^{(2)}(k)$
+\end_inset
+
+ & Tidal spin-2 tensor structure 
+\begin_inset Formula $\frac{1}{2}(A_{ik}A_{jl}+A_{il}A_{jk})-\frac{1}{3}A_{ij}A_{kl}$
+\end_inset
+
+ & 
+\begin_inset Formula $+4$
+\end_inset
+
+ 
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset Formula $\sigma,\,T,\,\tau$
+\end_inset
+
+ & Spatial smearing width 
+\begin_inset Formula $\sigma$
+\end_inset
+
+, temporal width 
+\begin_inset Formula $T$
+\end_inset
+
+, aspect ratio 
+\begin_inset Formula $\tau\equiv T/\sigma$
+\end_inset
+
+ & 
+\begin_inset Formula $-1,\,-1,\,0$
+\end_inset
+
+ 
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+bottomrule
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{tabularx}
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Stress-Energy Commutator and Distributional Foundations
+\end_layout
+
+\begin_layout Subsection
+Two-Point Functions and Improved Stress-Energy Tensor
+\end_layout
+
+\begin_layout Standard
+For a free real scalar field satisfying 
+\begin_inset Formula $(\Box+m^{2})\phi=0$
+\end_inset
+
+ and 
+\begin_inset Formula $[\phi(x),\phi(y)]=\ii\Delta(z)\one$
+\end_inset
+
+ with 
+\begin_inset Formula $z^{\mu}=x^{\mu}-y^{\mu}$
+\end_inset
+
+, the positive-frequency Wightman function is 
+\begin_inset Formula 
+\begin{equation}
+W(z)\equiv\langle0|\phi(x)\phi(y)|0\rangle=\int\dd\mu_{m}(p)\,\ee^{-\ii p\cdot z},\label{eq:wightman}
+\end{equation}
+
+\end_inset
+
+with 
+\begin_inset Formula $W(z)-W(-z)=\ii\Delta(z)$
+\end_inset
+
+.
+ Denoting 
+\begin_inset Formula $W_{\mu}(z)\equiv\partial_{\mu}W(z)$
+\end_inset
+
+ and 
+\begin_inset Formula $W_{\mu\rho}(z)\equiv\partial_{\mu}\partial_{\rho}W(z)$
+\end_inset
+
+, differentiation with 
+\begin_inset Formula $\partial_{\mu}^{x}z^{\alpha}=+\delta_{\mu}{}^{\alpha}$
+\end_inset
+
+ and 
+\begin_inset Formula $\partial_{\rho}^{y}z^{\alpha}=-\delta_{\rho}{}^{\alpha}$
+\end_inset
+
+ yields 
+\begin_inset Formula $\langle0|\partial_{\mu}\phi(x)\phi(y)|0\rangle=W_{\mu}(z)$
+\end_inset
+
+, 
+\begin_inset Formula $\langle0|\phi(x)\partial_{\rho}\phi(y)|0\rangle=-W_{\rho}(z)$
+\end_inset
+
+, 
+\begin_inset Formula $\langle0|\partial_{\mu}\phi(x)\partial_{\rho}\phi(y)|0\rangle=-W_{\mu\rho}(z)$
+\end_inset
+
+, together with 
+\begin_inset Formula $W_{\mu}(z)+W_{\mu}(-z)=\ii\Delta_{\mu}(z)$
+\end_inset
+
+ and 
+\begin_inset Formula $W_{\mu\nu}(z)-W_{\mu\nu}(-z)=\ii\Delta_{\mu\nu}(z)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+With our 
+\begin_inset Formula $(+,-,-,-)$
+\end_inset
+
+ curvature convention, the matter action with arbitrary curvature coupling
+ 
+\begin_inset Formula $\xi$
+\end_inset
+
+ is 
+\begin_inset Formula 
+\begin{equation}
+S_{m}[g,\phi]=\frac{1}{2}\int\dd^{4}x\sqrt{-g}\left(g^{\mu\nu}\partial_{\mu}\phi\,\partial_{\nu}\phi-m^{2}\phi^{2}+\xi R\phi^{2}\right).\label{eq:matter_action}
+\end{equation}
+
+\end_inset
+
+Varying via 
+\begin_inset Formula $T^{ab}=-\frac{2}{\sqrt{-g}}\frac{\delta S_{m}}{\delta g_{ab}}$
+\end_inset
+
+, restricting to Minkowski spacetime, and normal ordering with respect to
+ the vacuum gives the improved stress-energy tensor 
+\begin_inset Formula 
+\begin{equation}
+T_{\mu\nu}^{(\xi)}(x)=T_{\mu\nu}^{(0)}(x)+\xi\left(\eta_{\mu\nu}\Box-\partial_{\mu}\partial_{\nu}\right)\normord{\phi^{2}(x)},\label{eq:improved_T}
+\end{equation}
+
+\end_inset
+
+where 
+\begin_inset Formula $T_{\mu\nu}^{(0)}=\normord{\partial_{\mu}\phi\,\partial_{\nu}\phi}-\frac{1}{2}\eta_{\mu\nu}\normord{(\partial_{\alpha}\phi\,\partial^{\alpha}\phi-m^{2}\phi^{2})}$
+\end_inset
+
+.
+ Using 
+\begin_inset Formula $\Box\normord{\phi^{2}}=2\normord{\partial_{\alpha}\phi\,\partial^{\alpha}\phi}-2m^{2}\normord{\phi^{2}}$
+\end_inset
+
+ on shell, the trace is 
+\begin_inset Formula 
+\begin{equation}
+T^{(\xi)\mu}{}_{\mu}=(6\xi-1)\normord{\partial_{\alpha}\phi\,\partial^{\alpha}\phi}+(2-6\xi)m^{2}\normord{\phi^{2}},\label{eq:trace_T}
+\end{equation}
+
+\end_inset
+
+which vanishes identically at conformal coupling 
+\begin_inset Formula $\xi=1/6$
+\end_inset
+
+ and 
+\begin_inset Formula $m=0$
+\end_inset
+
+, while the improvement term is identically conserved, 
+\begin_inset Formula $\partial^{\mu}(\eta_{\mu\nu}\Box-\partial_{\mu}\partial_{\nu})\normord{\phi^{2}}=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Subsection
+Compact Commutator Decomposition
+\end_layout
+
+\begin_layout Standard
+Introducing the five-component vector 
+\begin_inset Formula $\Psi_{A}(x)=(\partial_{\alpha}\phi(x),\,m\phi(x))$
+\end_inset
+
+, 
+\begin_inset Formula $G^{AB}=\mathrm{diag}(\eta^{\alpha\beta},-1)$
+\end_inset
+
+, 
+\begin_inset Formula $E_{\mu}{}^{\alpha}=\delta_{\mu}{}^{\alpha}$
+\end_inset
+
+, 
+\begin_inset Formula $E_{\mu}{}^{4}=0$
+\end_inset
+
+, and 
+\begin_inset Formula $P_{\mu\nu}^{AB}\equiv E_{\mu}{}^{A}E_{\nu}{}^{B}+E_{\nu}{}^{A}E_{\mu}{}^{B}-\eta_{\mu\nu}G^{AB}$
+\end_inset
+
+, the minimal tensor takes the compact form 
+\begin_inset Formula $T_{\mu\nu}^{(0)}=\frac{1}{2}P_{\mu\nu}^{AB}\normord{\Psi_{A}\Psi_{B}}$
+\end_inset
+
+.
+ By Wick's theorem, the quartic normal-ordered term cancels identically
+ in the commutator, yielding 
+\begin_inset Formula 
+\begin{equation}
+\left[T_{\mu\nu}^{(\xi)}(x),\,T_{\rho\sigma}^{(\xi)}(y)\right]=O_{\mu\nu\rho\sigma}^{(\xi)}(x,y)+C_{\mu\nu\rho\sigma}^{(\xi)}(z)\one,\label{eq:comm_decomp}
+\end{equation}
+
+\end_inset
+
+where for 
+\begin_inset Formula $\xi=0$
+\end_inset
+
+, with 
+\begin_inset Formula $c_{AC}(z)=[\Psi_{A}(x),\Psi_{C}(y)]$
+\end_inset
+
+ and 
+\begin_inset Formula $W_{AC}(z)=\langle0|\Psi_{A}(x)\Psi_{C}(y)|0\rangle$
+\end_inset
+
+, 
+\begin_inset Formula 
+\begin{align}
+O_{\mu\nu\rho\sigma}^{(0)}(x,y) & =P_{\mu\nu}^{AB}P_{\rho\sigma}^{CD}\,c_{AC}(z)\normord{\Psi_{B}(x)\Psi_{D}(y)},\nonumber \\
+C_{\mu\nu\rho\sigma}^{(0)}(z) & =Q_{\mu\nu\rho\sigma}^{(0)}(z)-Q_{\mu\nu\rho\sigma}^{(0)}(-z),\label{eq:O_C_compact}
+\end{align}
+
+\end_inset
+
+and 
+\begin_inset Formula $Q_{\mu\nu\rho\sigma}^{(0)}(z)=\frac{1}{2}P_{\mu\nu}^{AB}P_{\rho\sigma}^{CD}W_{AC}(z)W_{BD}(z)$
+\end_inset
+
+.
+ Expanding
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:O_C_compact"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ in terms of 
+\begin_inset Formula $K_{\alpha\beta}\equiv\normord{\partial_{\alpha}\phi(x)\partial_{\beta}\phi(y)}$
+\end_inset
+
+, 
+\begin_inset Formula $F_{\mu}\equiv\normord{\partial_{\mu}\phi(x)\phi(y)}$
+\end_inset
+
+, 
+\begin_inset Formula $H_{\mu}\equiv\normord{\phi(x)\partial_{\mu}\phi(y)}$
+\end_inset
+
+, and 
+\begin_inset Formula $D\equiv\normord{\phi(x)\phi(y)}$
+\end_inset
+
+ reproduces the explicit nine-commutator expansion verified in Appendix
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "app:nine_comm"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+: 
+\begin_inset Formula 
+\begin{align}
+O_{\mu\nu\rho\sigma}^{(0)}(x,y) & =-\ii\big[\Delta_{\mu\rho}K_{\nu\sigma}+\Delta_{\mu\sigma}K_{\nu\rho}+\Delta_{\nu\rho}K_{\mu\sigma}\nonumber \\
+ & \quad+\Delta_{\nu\sigma}K_{\mu\rho}\big]\nonumber \\
+ & \quad+\ii\eta_{\rho\sigma}\big[\Delta_{\mu}{}^{\alpha}K_{\nu\alpha}+\Delta_{\nu}{}^{\alpha}K_{\mu\alpha}\big]\nonumber \\
+ & \quad+\ii\eta_{\mu\nu}\big[\Delta_{\rho}{}^{\alpha}K_{\alpha\sigma}+\Delta_{\sigma}{}^{\alpha}K_{\alpha\rho}\big]-\ii\eta_{\mu\nu}\eta_{\rho\sigma}\Delta^{\alpha\beta}K_{\alpha\beta}\nonumber \\
+ & \quad+\ii m^{2}\eta_{\rho\sigma}\big[\Delta_{\mu}F_{\nu}+\Delta_{\nu}F_{\mu}\big]-\ii m^{2}\eta_{\mu\nu}\big[\Delta_{\rho}H_{\sigma}+\Delta_{\sigma}H_{\rho}\big]\nonumber \\
+ & \quad+\ii m^{2}\eta_{\mu\nu}\eta_{\rho\sigma}\Delta^{\alpha}(H_{\alpha}-F_{\alpha})+\ii m^{4}\eta_{\mu\nu}\eta_{\rho\sigma}\Delta D,\label{eq:O_expanded}\\
+Q_{\mu\nu\rho\sigma}^{(0)}(z) & =W_{\mu\rho}W_{\nu\sigma}+W_{\mu\sigma}W_{\nu\rho}-\eta_{\rho\sigma}W_{\mu}{}^{\alpha}W_{\nu\alpha}\nonumber \\
+ & \quad-\eta_{\mu\nu}W_{\rho}{}^{\alpha}W_{\sigma\alpha}+\tfrac{1}{2}\eta_{\mu\nu}\eta_{\rho\sigma}W^{\alpha\beta}W_{\alpha\beta}\nonumber \\
+ & \quad+m^{2}\eta_{\rho\sigma}W_{\mu}W_{\nu}+m^{2}\eta_{\mu\nu}W_{\rho}W_{\sigma}\nonumber \\
+ & \quad-m^{2}\eta_{\mu\nu}\eta_{\rho\sigma}W^{\alpha}W_{\alpha}+\tfrac{1}{2}m^{4}\eta_{\mu\nu}\eta_{\rho\sigma}W^{2}.\label{eq:Q_expanded}
+\end{align}
+
+\end_inset
+
+The 
+\begin_inset Formula $\xi$
+\end_inset
+
+-dependent contributions follow directly by applying 
+\begin_inset Formula $\mathcal{D}_{\mu\nu}^{(x)}=\eta_{\mu\nu}\Box_{x}-\partial_{\mu}^{x}\partial_{\nu}^{x}$
+\end_inset
+
+ to the 
+\begin_inset Formula $\normord{\phi^{2}}$
+\end_inset
+
+ commutators in
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:improved_T"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Subsection
+Distributional Regularity Across the Diagonal 
+\begin_inset Formula $z=0$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Both terms in
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:comm_decomp"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ are well-defined across the full spacetime including the diagonal 
+\begin_inset Formula $x=y$
+\end_inset
+
+ (distinguishing carefully between a well-defined distribution and an ill-define
+d pointwise value at 
+\begin_inset Formula $z=0$
+\end_inset
+
+):
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+begin{proposition}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+[
+\end_layout
+
+\end_inset
+
+Temperedness of 
+\begin_inset Formula $Q^{(\xi)}$
+\end_inset
+
+ and 
+\begin_inset Formula $C^{(\xi)}$
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+]
+\end_layout
+
+\end_inset
+
+ For any 
+\begin_inset Formula $m\ge0$
+\end_inset
+
+ and 
+\begin_inset Formula $\xi\in\mathbb{R}$
+\end_inset
+
+, 
+\begin_inset Formula $Q_{\mu\nu\rho\sigma}^{(\xi)},C_{\mu\nu\rho\sigma}^{(\xi)}\in\mathcal{S}'(\mathbb{R}^{4})$
+\end_inset
+
+.
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{proposition}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Proof
+Define the symmetric two-particle vertex with 
+\begin_inset Formula $k=p+q$
+\end_inset
+
+ and 
+\begin_inset Formula $s=k^{2}$
+\end_inset
+
+: 
+\begin_inset Formula 
+\begin{equation}
+V_{\mu\nu}^{(\xi)}(p,q)\equiv p_{\mu}q_{\nu}+p_{\nu}q_{\mu}-\eta_{\mu\nu}(p\cdot q+m^{2})+2\xi\left(s\eta_{\mu\nu}-k_{\mu}k_{\nu}\right).\label{eq:vertex}
+\end{equation}
+
+\end_inset
+
+Then 
+\begin_inset Formula $Q_{\mu\nu\rho\sigma}^{(\xi)}(z)=\frac{1}{2}\int\dd\mu_{m}(p)\,\dd\mu_{m}(q)\,V_{\mu\nu}^{(\xi)}V_{\rho\sigma}^{(\xi)}\,\ee^{-\ii(p+q)\cdot z}$
+\end_inset
+
+.
+ For any Schwartz test function 
+\begin_inset Formula $f\in\mathcal{S}(\mathbb{R}^{4})$
+\end_inset
+
+, the pairing involves 
+\begin_inset Formula $\widehat{f}(p+q)$
+\end_inset
+
+.
+ Because both 
+\begin_inset Formula $p$
+\end_inset
+
+ and 
+\begin_inset Formula $q$
+\end_inset
+
+ lie on the forward mass shell (
+\begin_inset Formula $p^{0}=E_{\mathbf{p}}>0$
+\end_inset
+
+, 
+\begin_inset Formula $q^{0}=E_{\mathbf{q}}>0$
+\end_inset
+
+), momentum addition is proper: 
+\begin_inset Formula 
+\begin{equation}
+k^{0}=E_{\mathbf{p}}+E_{\mathbf{q}}\ge\max(|\mathbf{p}|,|\mathbf{q}|)\ge\frac{1}{2}\left(|\mathbf{p}|+|\mathbf{q}|\right).\label{eq:proper_addition}
+\end{equation}
+
+\end_inset
+
+Rapid decay of 
+\begin_inset Formula $\widehat{f}(k)$
+\end_inset
+
+ as 
+\begin_inset Formula $k^{0}\to\infty$
+\end_inset
+
+ therefore dominates the polynomial growth of 
+\begin_inset Formula $V_{\mu\nu}^{(\xi)}V_{\rho\sigma}^{(\xi)}$
+\end_inset
+
+ in both 
+\begin_inset Formula $\mathbf{p}$
+\end_inset
+
+ and 
+\begin_inset Formula $\mathbf{q}$
+\end_inset
+
+ simultaneously, ensuring absolute convergence and continuity in 
+\begin_inset Formula $\mathcal{S}(\mathbb{R}^{4})$
+\end_inset
+
+.
+ Equivalently, Hörmander's wave-front criterion holds since 
+\begin_inset Formula $\mathrm{WF}(\partial^{\alpha}W)$
+\end_inset
+
+ is restricted to 
+\begin_inset Formula $k^{0}>0$
+\end_inset
+
+
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "BFK1996"
+literal "false"
+
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Standard
+For the operator part 
+\begin_inset Formula $O_{\mu\nu\rho\sigma}^{(\xi)}(x,y)$
+\end_inset
+
+, let 
+\begin_inset Formula $\mathcal{D}_{\mathrm{smooth}}\subset\mathcal{F}_{s}(\mathcal{H}_{1})$
+\end_inset
+
+ denote the dense subspace of finite-particle states with Schwartz wavefunctions
+ in 
+\begin_inset Formula $\mathcal{S}(\mathbb{R}^{3})$
+\end_inset
+
+.
+ For all 
+\begin_inset Formula $\Phi,\Psi\in\mathcal{D}_{\mathrm{smooth}}$
+\end_inset
+
+, matrix elements of bilocal normal-ordered products (such as 
+\begin_inset Formula $\langle\Phi|K_{\alpha\beta}(x,y)|\Psi\rangle$
+\end_inset
+
+) are smooth 
+\begin_inset Formula $C^{\infty}(\mathbb{R}^{4}\times\mathbb{R}^{4})$
+\end_inset
+
+ functions of polynomial growth.
+ Multiplying tempered distributions (
+\begin_inset Formula $\Delta$
+\end_inset
+
+ and its derivatives) by smooth tempered functions defines 
+\begin_inset Formula $O_{\mu\nu\rho\sigma}^{(\xi)}$
+\end_inset
+
+ rigorously across 
+\begin_inset Formula $x=y$
+\end_inset
+
+ as a 
+\series bold
+sesquilinear-form-valued distribution
+\series default
+ on 
+\begin_inset Formula $\mathcal{D}_{\mathrm{smooth}}\times\mathcal{D}_{\mathrm{smooth}}$
+\end_inset
+
+.
+ Moreover, as proved explicitly in Appendix
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "app:L2_bound"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+, smearing with any 
+\begin_inset Formula $F\in\mathcal{S}(\mathbb{R}^{8})$
+\end_inset
+
+ satisfies 
+\begin_inset Formula $\|O^{(\xi)}[F]\Psi\|<\infty$
+\end_inset
+
+ on 
+\begin_inset Formula $\mathcal{D}_{\mathrm{smooth}}$
+\end_inset
+
+, upgrading 
+\begin_inset Formula $O^{(\xi)}[F]$
+\end_inset
+
+ to a well-defined linear operator on 
+\begin_inset Formula $\mathcal{D}_{\mathrm{smooth}}$
+\end_inset
+
+.
+ Conservation (
+\begin_inset Formula $k^{\mu}V_{\mu\nu}^{(\xi)}=0$
+\end_inset
+
+) and microcausality (
+\begin_inset Formula $[T^{(\xi)}(x),T^{(\xi)}(y)]=0$
+\end_inset
+
+ for 
+\begin_inset Formula $z^{2}<0$
+\end_inset
+
+) follow immediately.
+\end_layout
+
+\begin_layout Section
+Spin-2 and Spin-0 Spectral Decomposition for Arbitrary 
+\begin_inset Formula $\xi$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Adopting 
+\begin_inset Formula $\widehat{Q}(k)=\int\dd^{4}z\,\ee^{\ii k\cdot z}Q(z)$
+\end_inset
+
+, the momentum-space Wightman correlator is 
+\begin_inset Formula 
+\begin{equation}
+\widehat{Q}_{\mu\nu\rho\sigma}^{(\xi)}(k)=\frac{1}{2}\int\dd\mu_{m}(p)\,\dd\mu_{m}(q)\,(2\pi)^{4}\delta^{(4)}(k-p-q)\,V_{\mu\nu}^{(\xi)}V_{\rho\sigma}^{(\xi)},\label{eq:Q_hat}
+\end{equation}
+
+\end_inset
+
+supported on 
+\begin_inset Formula $k^{0}>0$
+\end_inset
+
+ and 
+\begin_inset Formula $s\equiv k^{2}\ge4m^{2}$
+\end_inset
+
+.
+ In the center-of-mass frame 
+\begin_inset Formula $k^{\mu}=(\sqrt{s},\mathbf{0})$
+\end_inset
+
+, two-body phase space gives 
+\begin_inset Formula $\Phi_{2}(k)=\frac{1}{8\pi}\beta(s)\theta(k^{0})\theta(s-4m^{2})$
+\end_inset
+
+ with 
+\begin_inset Formula $\beta(s)\equiv\sqrt{1-4m^{2}/s}$
+\end_inset
+
+.
+ Defining the transverse projector 
+\begin_inset Formula $\theta_{\mu\nu}(k)\equiv\eta_{\mu\nu}-k_{\mu}k_{\nu}/s$
+\end_inset
+
+ and the spin-2 and spin-0 projectors 
+\begin_inset Formula 
+\begin{align}
+P_{\mu\nu\rho\sigma}^{(2)}(k) & \equiv\frac{1}{2}\left(\theta_{\mu\rho}\theta_{\nu\sigma}+\theta_{\mu\sigma}\theta_{\nu\rho}\right)-\frac{1}{3}\theta_{\mu\nu}\theta_{\rho\sigma},\nonumber \\
+P_{\mu\nu\rho\sigma}^{(0)}(k) & \equiv\frac{1}{3}\theta_{\mu\nu}\theta_{\rho\sigma},\label{eq:spin_projectors}
+\end{align}
+
+\end_inset
+
+we observe that the 
+\begin_inset Formula $\xi$
+\end_inset
+
+-term in
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:vertex"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ is purely proportional to 
+\begin_inset Formula $\theta_{\mu\nu}(k)$
+\end_inset
+
+ (
+\begin_inset Formula $2\xi s\,\theta_{\mu\nu}$
+\end_inset
+
+) and is therefore orthogonal to the traceless projector 
+\begin_inset Formula $P^{(2)}$
+\end_inset
+
+.
+ Hence 
+\series bold
+
+\begin_inset Formula $\xi$
+\end_inset
+
+ leaves the spin-2 spectral density completely unchanged and modifies only
+ the spin-0 sector
+\series default
+ via the trace shift 
+\begin_inset Formula $V^{(\xi)\mu}{}_{\mu}=-s(1-6\xi)-2m^{2}$
+\end_inset
+
+: 
+\begin_inset Formula 
+\begin{align}
+\widehat{Q}_{\mu\nu\rho\sigma}^{(\xi)}(k) & =\theta(k^{0})\theta(s-4m^{2})\Big[\rho_{2}(s)P_{\mu\nu\rho\sigma}^{(2)}(k)\nonumber \\
+ & \qquad+\rho_{0}^{(\xi)}(s)P_{\mu\nu\rho\sigma}^{(0)}(k)\Big],\label{eq:Q_spectral}\\
+\rho_{2}(s) & =\frac{s^{2}}{480\pi}\beta(s)^{5},\nonumber \\
+\rho_{0}^{(\xi)}(s) & =\frac{s^{2}}{48\pi}\!\left(1-6\xi+\frac{2m^{2}}{s}\right)^{\!2}\!\beta(s),\label{eq:spectral_densities}
+\end{align}
+
+\end_inset
+
+in exact agreement with
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "MartinVerdaguer2000"
+literal "false"
+
+\end_inset
+
+.
+ Two structural features of
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:spectral_densities"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ govern all subsequent regimes: 
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+setlength{
+\backslash
+itemsep}{1pt}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+setlength{
+\backslash
+parskip}{0pt}
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+Massless limit (
+\begin_inset Formula $m\to0^{+}$
+\end_inset
+
+):
+\series default
+ 
+\begin_inset Formula $\rho_{0}^{(\xi)}(s)\to\frac{(1-6\xi)^{2}s^{2}}{48\pi}$
+\end_inset
+
+, which vanishes at conformal coupling 
+\begin_inset Formula $\xi=1/6$
+\end_inset
+
+ and takes the identical value at both 
+\begin_inset Formula $\xi=0$
+\end_inset
+
+ and 
+\begin_inset Formula $\xi=1/3$
+\end_inset
+
+ since 
+\begin_inset Formula $(1-6\xi)^{2}=1$
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+Threshold behavior (
+\begin_inset Formula $s\to4m^{2}$
+\end_inset
+
+):
+\series default
+ 
+\begin_inset Formula $(1-6\xi+2m^{2}/s)^{2}\to\frac{9}{4}(1-4\xi)^{2}$
+\end_inset
+
+.
+ Thus 
+\begin_inset Formula $\rho_{0}^{(\xi)}\propto\beta$
+\end_inset
+
+ dominates over 
+\begin_inset Formula $\rho_{2}\propto\beta^{5}$
+\end_inset
+
+ near threshold for 
+\emph on
+every
+\emph default
+ 
+\begin_inset Formula $\xi\neq1/4$
+\end_inset
+
+ (including a massive conformally coupled scalar 
+\begin_inset Formula $\xi=1/6$
+\end_inset
+
+, where 
+\begin_inset Formula $(1-4\xi)^{2}=1/9\neq0$
+\end_inset
+
+), and vanishes at leading order only at the threshold-cancellation coupling
+ 
+\begin_inset Formula $\xi=1/4$
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Standard
+The symmetric noise kernel and central commutator follow as 
+\begin_inset Formula $\widehat{N}^{T,(\xi)}(k)=\frac{1}{2}\theta(s-4m^{2})[\rho_{2}P^{(2)}+\rho_{0}^{(\xi)}P^{(0)}]$
+\end_inset
+
+ and 
+\begin_inset Formula $\widehat{C}^{(\xi)}(k)=2\,\mathrm{sgn}(k^{0})\widehat{N}^{T,(\xi)}(k)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Section
+Linearized Induced Gravity and the Fixed-Observer Tidal Noise Kernel
+\end_layout
+
+\begin_layout Standard
+In harmonic gauge 
+\begin_inset Formula $\partial^{\mu}\bar{h}_{\mu\nu}=0$
+\end_inset
+
+, the linearized Einstein equation reads 
+\begin_inset Formula $\Box\bar{h}_{\mu\nu}=-\kappa T_{\mu\nu}^{(\xi)}$
+\end_inset
+
+ (
+\begin_inset Formula $\kappa\equiv16\pi G$
+\end_inset
+
+).
+ In the isolated 
+\begin_inset Formula $O(G^{2})$
+\end_inset
+
+ induced sector, 
+\begin_inset Formula $\bar{h}_{\mu\nu}^{\mathrm{ind}}=-\kappa G_{\mathrm{ret}}*T_{\mu\nu}^{(\xi)}$
+\end_inset
+
+ with 
+\begin_inset Formula $\widehat{G}_{\mathrm{ret}}(k)=-(k^{2}+\ii0\,k^{0})^{-1}$
+\end_inset
+
+.
+ For 
+\begin_inset Formula $m>0$
+\end_inset
+
+, the support 
+\begin_inset Formula $s\ge4m^{2}>0$
+\end_inset
+
+ is strictly separated from the graviton pole 
+\begin_inset Formula $s=0$
+\end_inset
+
+, so 
+\begin_inset Formula $\widehat{G}_{\mathrm{ret}}(k)\widehat{G}_{\mathrm{adv}}(k)=s^{-2}$
+\end_inset
+
+ and the induced metric noise kernel is 
+\begin_inset Formula 
+\begin{align}
+\widehat{N}_{\mu\nu\rho\sigma}^{(\bar{h})}(k;\xi) & =\theta(s-4m^{2})\Bigg[\frac{4\pi G^{2}}{15}\beta(s)^{5}P_{\mu\nu\rho\sigma}^{(2)}(k)\nonumber \\
+ & \quad+\frac{8\pi G^{2}}{3}\!\left(1-6\xi+\frac{2m^{2}}{s}\right)^{\!2}\!\beta(s)P_{\mu\nu\rho\sigma}^{(0)}(k)\Bigg].\label{eq:N_hbar}
+\end{align}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+To construct a gauge-invariant observable, we project the linearized Riemann
+ tensor 
+\begin_inset Formula $R_{\mu\nu\rho\sigma}^{(1)}=\frac{1}{2}[\partial_{\rho}\partial_{\nu}h_{\mu\sigma}+\partial_{\sigma}\partial_{\mu}h_{\nu\rho}-\partial_{\sigma}\partial_{\nu}h_{\mu\rho}-\partial_{\rho}\partial_{\mu}h_{\nu\sigma}]$
+\end_inset
+
+ onto the tidal tensor 
+\begin_inset Formula $\mathcal{E}_{ij}\equiv R_{0i0j}^{(1)}$
+\end_inset
+
+ of a static observer with four-velocity 
+\begin_inset Formula $u^{\mu}=(1,\mathbf{0})$
+\end_inset
+
+.
+ Introducing 
+\begin_inset Formula $r_{i}^{\mu}(k)\equiv k_{0}\delta_{i}^{\mu}-k_{i}\delta_{0}^{\mu}$
+\end_inset
+
+, we obtain in momentum space 
+\begin_inset Formula 
+\begin{equation}
+\mathcal{E}_{ij}(k)=D_{ij}^{\mu\nu}(k)\,h_{\mu\nu}(k),\qquad D_{ij}^{\mu\nu}(k)\equiv\frac{1}{2}r_{i}^{(\mu}r_{j}^{\nu)}.\label{eq:E_ij_k}
+\end{equation}
+
+\end_inset
+
+In signature 
+\begin_inset Formula $(+,-,-,-)$
+\end_inset
+
+, 
+\begin_inset Formula $r_{i}^{\mu}$
+\end_inset
+
+ satisfies two exact identities: 
+\begin_inset Formula 
+\begin{equation}
+k_{\mu}r_{i}^{\mu}=0,\qquad r_{i}^{\mu}\theta_{\mu\nu}(k)r_{j}^{\nu}=r_{i}^{\mu}\eta_{\mu\nu}r_{j}^{\nu}=k_{i}k_{j}-k_{0}^{2}\delta_{ij}\equiv-A_{ij}(k).\label{eq:r_identities}
+\end{equation}
+
+\end_inset
+
+With the trace-reversal map 
+\begin_inset Formula $J_{\mu\nu}{}^{\alpha\beta}=I_{\mu\nu}{}^{\alpha\beta}-\frac{1}{2}\eta_{\mu\nu}\eta^{\alpha\beta}$
+\end_inset
+
+ and total transfer operator 
+\begin_inset Formula $\mathcal{L}_{ij}{}^{\alpha\beta}=D_{ij}^{\mu\nu}J_{\mu\nu}{}^{\alpha\beta}$
+\end_inset
+
+: 
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+setlength{
+\backslash
+itemsep}{1pt}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+setlength{
+\backslash
+parskip}{0pt}
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+Spin-2 contraction:
+\series default
+ Since 
+\begin_inset Formula $P^{(2)}$
+\end_inset
+
+ is traceless, 
+\begin_inset Formula $J$
+\end_inset
+
+ acts as the identity and
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:r_identities"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ gives 
+\begin_inset Formula 
+\begin{equation}
+\mathcal{S}_{ij,kl}^{(2)}(k)\equiv\mathcal{L}_{ij}^{\alpha\beta}P_{\alpha\beta\gamma\delta}^{(2)}\mathcal{L}_{kl}^{\gamma\delta}=\frac{1}{4}\mathbb{P}_{ij,kl}^{(2)}(k),\label{eq:S2_contraction}
+\end{equation}
+
+\end_inset
+
+where 
+\begin_inset Formula $\mathbb{P}_{ij,kl}^{(2)}(k)\equiv\frac{1}{2}(A_{ik}A_{jl}+A_{il}A_{jk})-\frac{1}{3}A_{ij}A_{kl}$
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+Spin-0 contraction:
+\series default
+ Since 
+\begin_inset Formula $\eta^{\alpha\beta}\theta_{\alpha\beta}=3$
+\end_inset
+
+, 
+\begin_inset Formula $J_{\mu\nu}{}^{\alpha\beta}\theta_{\alpha\beta}=-\frac{1}{2}\eta_{\mu\nu}-k_{\mu}k_{\nu}/s$
+\end_inset
+
+.
+ By 
+\begin_inset Formula $k_{\mu}r_{i}^{\mu}=0$
+\end_inset
+
+, the pure-gauge term drops out, giving 
+\begin_inset Formula $\mathcal{L}_{ij}^{\alpha\beta}\theta_{\alpha\beta}=-\frac{1}{4}(r_{i}^{\mu}\eta_{\mu\nu}r_{j}^{\nu})=+\frac{1}{4}A_{ij}(k)$
+\end_inset
+
+, and hence 
+\begin_inset Formula 
+\begin{align}
+\mathcal{S}_{ij,kl}^{(0)}(k) & \equiv\mathcal{L}_{ij}^{\alpha\beta}P_{\alpha\beta\gamma\delta}^{(0)}\mathcal{L}_{kl}^{\gamma\delta}\nonumber \\
+ & =\frac{1}{3}\!\left(\frac{1}{4}A_{ij}\right)\!\left(\frac{1}{4}A_{kl}\right)=\frac{1}{48}A_{ij}(k)A_{kl}(k).\label{eq:S0_contraction}
+\end{align}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Combining these contractions with
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:N_hbar"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ yields the closed-form fixed-observer tidal noise kernel: 
+\begin_inset Formula 
+\begin{align}
+\widehat{N}_{ij,kl}^{(\mathcal{E})}(k;\xi) & =\theta(s-4m^{2})\Bigg[\frac{\pi G^{2}}{15}\beta(s)^{5}\,\mathbb{P}_{ij,kl}^{(2)}(k)\nonumber \\
+ & \quad+\frac{\pi G^{2}}{18}\!\left(1-6\xi+\frac{2m^{2}}{s}\right)^{\!2}\!\beta(s)\,A_{ij}(k)A_{kl}(k)\Bigg].\label{eq:tidal_kernel}
+\end{align}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Notably, every factor of 
+\begin_inset Formula $s^{-2}$
+\end_inset
+
+ from 
+\begin_inset Formula $\widehat{G}_{\mathrm{ret}}\widehat{G}_{\mathrm{adv}}$
+\end_inset
+
+ and every 
+\begin_inset Formula $s^{-1}$
+\end_inset
+
+ in 
+\begin_inset Formula $\theta_{\mu\nu}$
+\end_inset
+
+ has canceled identically.
+ Defining the massless case via 
+\begin_inset Formula $\lim_{m\to0^{+}}\widehat{N}_{ij,kl}^{(\mathcal{E})}(k;\xi)$
+\end_inset
+
+ avoids the 
+\begin_inset Formula $s=0$
+\end_inset
+
+ pinch singularity of 
+\begin_inset Formula $G_{\mathrm{ret}}G_{\mathrm{adv}}$
+\end_inset
+
+ on the light cone and yields a regular tempered distribution on 
+\begin_inset Formula $\mathbb{R}^{4}$
+\end_inset
+
+ that commutes with smooth smearing integrals by dominated convergence.
+ Physically, this mass-regulated limit selects the unique stationary adiabatic
+ switch-on state (
+\begin_inset Formula $t_{0}\to-\infty$
+\end_inset
+
+); switching the gravitational coupling on at a finite initial time 
+\begin_inset Formula $t_{0}$
+\end_inset
+
+ adds only homogeneous free-graviton transients determined by the initial
+ data, leaving the stationary induced kernel
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:tidal_kernel"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ unchanged.
+\end_layout
+
+\begin_layout Section
+Smeared Tidal Observables, Coupling Dependence, and Mass-Time Regimes
+\end_layout
+
+\begin_layout Subsection
+Detector-Derived UV-Finite Tidal Displacement Observable
+\end_layout
+
+\begin_layout Standard
+Under our Riemann and 
+\begin_inset Formula $(+,-,-,-)$
+\end_inset
+
+ conventions, raising the first spatial index gives 
+\begin_inset Formula $\mathcal{E}^{i}{}_{j}=\eta^{ik}\mathcal{E}_{kj}=-\mathcal{E}_{ij}$
+\end_inset
+
+, so geodesic deviation for test masses separated by 
+\begin_inset Formula $\xi^{i}(t)=Ln^{i}+\delta\xi^{i}(t)$
+\end_inset
+
+ (
+\begin_inset Formula $|\mathbf{n}|=1$
+\end_inset
+
+) reads 
+\begin_inset Formula $\delta\ddot{\xi}^{i}=-\mathcal{E}^{i}{}_{j}Ln^{j}=+\mathcal{E}_{ij}Ln^{j}$
+\end_inset
+
+.
+ A sharp-switched double integral 
+\begin_inset Formula $\delta\xi^{i}(t)=-Ln^{j}\int_{0}^{t}\dd\tau\,(t-\tau)\mathcal{E}^{i}{}_{j}(\tau,\mathbf{x}_{0})$
+\end_inset
+
+ has frequency response 
+\begin_inset Formula $|F_{t}(\omega)|^{2}\sim t^{2}/\omega^{2}$
+\end_inset
+
+, which diverges in the UV as 
+\begin_inset Formula $\int^{\infty}\dd\omega\,\omega^{2}=\infty$
+\end_inset
+
+ against the 
+\begin_inset Formula $\omega^{4}$
+\end_inset
+
+ growth of 
+\begin_inset Formula $\widehat{N}^{(\mathcal{E})}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+To obtain a well-defined operational observable, we model the apparatus
+ as a finite-size test mass with normalized isotropic mass distribution
+ 
+\begin_inset Formula $f(\mathbf{x})$
+\end_inset
+
+ (
+\begin_inset Formula $\int\dd^{3}x\,f=1$
+\end_inset
+
+) coupled to a damped harmonic-oscillator readout of natural frequency 
+\begin_inset Formula $\Omega_{0}$
+\end_inset
+
+ and damping rate 
+\begin_inset Formula $\gamma$
+\end_inset
+
+: 
+\begin_inset Formula 
+\begin{equation}
+\delta\ddot{\xi}^{i}+2\gamma\,\delta\dot{\xi}^{i}+\Omega_{0}^{2}\,\delta\xi^{i}=-Ln^{j}\int\dd^{3}x\,f(\mathbf{x})\,\mathcal{E}^{i}{}_{j}(t,\mathbf{x}).\label{eq:detector_ode}
+\end{equation}
+
+\end_inset
+
+Its causal retarded Green's function 
+\begin_inset Formula $G_{\mathrm{det}}(\tau)=\theta(\tau)\Omega_{d}^{-1}\ee^{-\gamma\tau}\sin(\Omega_{d}\tau)$
+\end_inset
+
+ (
+\begin_inset Formula $\Omega_{d}\equiv\sqrt{\Omega_{0}^{2}-\gamma^{2}}$
+\end_inset
+
+) has dimension 
+\begin_inset Formula $\mathrm{Length}$
+\end_inset
+
+.
+ Averaging the resulting displacement 
+\begin_inset Formula $\delta\xi^{i}(t)$
+\end_inset
+
+ against a smooth temporal readout envelope 
+\begin_inset Formula $W_{T}(t)$
+\end_inset
+
+ of duration 
+\begin_inset Formula $T$
+\end_inset
+
+ (
+\begin_inset Formula $\int\dd t\,W_{T}=1$
+\end_inset
+
+, which removes instantaneous switch-on discontinuities) yields the UV-finite
+ linear tidal observable 
+\begin_inset Formula 
+\begin{equation}
+\delta\xi_{f}^{i}\equiv-Ln^{j}\int_{-\infty}^{\infty}\dd\tau\,r(\tau)\int\dd^{3}x\,f(\mathbf{x})\,\mathcal{E}^{i}{}_{j}(\tau,\mathbf{x}),\label{eq:smeared_obs}
+\end{equation}
+
+\end_inset
+
+with effective temporal response kernel 
+\begin_inset Formula $r(\tau)\equiv\int\dd t\,W_{T}(t)G_{\mathrm{det}}(t-\tau)$
+\end_inset
+
+ of dimension 
+\begin_inset Formula $[r(\tau)\dd\tau]=\mathrm{Length}^{2}$
+\end_inset
+
+.
+ Three physical limits of
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:detector_ode"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ are analyzed below: (a) in the 
+\emph on
+quasistatic (stiff-oscillator) limit
+\emph default
+ 
+\begin_inset Formula $\Omega_{0}\gg T^{-1}$
+\end_inset
+
+, 
+\begin_inset Formula $G_{\mathrm{det}}(\tau)\simeq\Omega_{0}^{-2}\delta(\tau)$
+\end_inset
+
+, so 
+\begin_inset Formula $r(\tau)\simeq\Omega_{0}^{-2}W_{T}(\tau)$
+\end_inset
+
+ and absolute variances scale as 
+\begin_inset Formula $\Omega_{0}^{-4}$
+\end_inset
+
+—replacing 
+\begin_inset Formula $\Omega_{0}^{-2}$
+\end_inset
+
+ by 
+\begin_inset Formula $T^{2}$
+\end_inset
+
+ with a Gaussian readout 
+\begin_inset Formula $W_{T}(\tau)=(\sqrt{2\pi}T)^{-1}\ee^{-\tau^{2}/(2T^{2})}$
+\end_inset
+
+ is purely a dimensional normalization convention (producing the 
+\begin_inset Formula $T^{4}$
+\end_inset
+
+ prefactor in Secs.
+\begin_inset space ~
+\end_inset
+
+V.B–V.C), whereas all dimensionless anisotropy ratios 
+\begin_inset Formula $\sigma_{\parallel}^{2}/\sigma_{\perp}^{2}$
+\end_inset
+
+ are strictly independent of 
+\begin_inset Formula $\Omega_{0}$
+\end_inset
+
+; (b) a 
+\emph on
+critically damped
+\emph default
+ oscillator (
+\begin_inset Formula $\gamma=\Omega_{0}=T^{-1}$
+\end_inset
+
+, 
+\begin_inset Formula $\tilde{G}_{\mathrm{det}}(\omega)=T^{2}/(1-\ii\omega T)^{2}$
+\end_inset
+
+) read out through a second-order causal low-pass filter 
+\begin_inset Formula $\tilde{W}_{T}(\omega)=(1-\ii\omega T)^{-2}$
+\end_inset
+
+ yields identically the strictly causal response
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:causal_filter"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+; and (c) an 
+\emph on
+underdamped resonant
+\emph default
+ detector (
+\begin_inset Formula $\Omega_{0},Q\equiv\Omega_{0}/(2\gamma)>1$
+\end_inset
+
+) probes the pair-creation threshold 
+\begin_inset Formula $\Omega_{0}\approx2m$
+\end_inset
+
+ directly (Sec.
+\begin_inset space ~
+\end_inset
+
+V.D).
+ Because the linearized Riemann tensor 
+\begin_inset Formula $R_{\mu\nu\rho\sigma}^{(1)}$
+\end_inset
+
+ is pointwise gauge-invariant on Minkowski spacetime, 
+\begin_inset Formula $\delta\xi_{f}^{i}$
+\end_inset
+
+ is strictly 
+\emph on
+gauge-invariant
+\emph default
+; the smearing profiles 
+\begin_inset Formula $f(\mathbf{x}),r(\tau)$
+\end_inset
+
+ encode the physical 
+\emph on
+observer-dependence
+\emph default
+ of the static laboratory frame 
+\begin_inset Formula $u^{\mu}=(1,\mathbf{0})$
+\end_inset
+
+ rather than a gauge choice.
+ Its symmetric covariance tensor (independent of the overall sign of
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:smeared_obs"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+) is 
+\begin_inset Formula 
+\begin{align}
+\Sigma^{ik} & \equiv\frac{1}{2}\langle\{\delta\xi_{f}^{i},\delta\xi_{f}^{k}\}\rangle\nonumber \\
+ & =L^{2}n^{j}n^{l}\int\frac{\dd^{4}k}{(2\pi)^{4}}\,|\tilde{r}(k^{0})|^{2}\,|\tilde{f}(\mathbf{k})|^{2}\,\widehat{N}^{(\mathcal{E})i}{}_{j}{}^{k}{}_{l}(k;\xi).\label{eq:covariance}
+\end{align}
+
+\end_inset
+
+Setting 
+\begin_inset Formula $\omega\equiv k^{0}$
+\end_inset
+
+ and 
+\begin_inset Formula $p\equiv|\mathbf{k}|$
+\end_inset
+
+, angular averaging over 
+\begin_inset Formula $S^{2}$
+\end_inset
+
+ yields 
+\begin_inset Formula 
+\begin{align}
+\langle n^{j}n^{l}A_{ij}A_{kl}\rangle_{\Omega} & =\frac{p^{4}}{15}(\delta_{ik}-n_{i}n_{k})\nonumber \\
+ & \quad+\left(\omega^{4}-\frac{2}{3}\omega^{2}p^{2}+\frac{1}{5}p^{4}\right)n_{i}n_{k},\label{eq:ang_A}\\
+\langle n^{j}n^{l}\mathbb{P}_{ij,kl}^{(2)}\rangle_{\Omega} & =\left(\frac{1}{2}\omega^{4}-\frac{1}{3}\omega^{2}p^{2}+\frac{2}{45}p^{4}\right)(\delta_{ik}-n_{i}n_{k})\nonumber \\
+ & \quad+\left(\frac{2}{3}\omega^{4}-\frac{4}{9}\omega^{2}p^{2}+\frac{2}{15}p^{4}\right)n_{i}n_{k},\label{eq:ang_P2}
+\end{align}
+
+\end_inset
+
+decomposing the covariance into transverse and longitudinal variances 
+\begin_inset Formula $\Sigma^{ik}=\sigma_{\perp}^{2}(\delta^{ik}-n^{i}n^{k})+\sigma_{\parallel}^{2}n^{i}n^{k}$
+\end_inset
+
+, with 
+\begin_inset Formula $\sigma_{\perp,\parallel}^{2}=\sigma_{\perp,\parallel,(2)}^{2}+\sigma_{\perp,\parallel,(0)}^{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Subsection
+Universal 
+\begin_inset Formula $SO(3)$
+\end_inset
+
+ 
+\begin_inset Formula $3:1$
+\end_inset
+
+ Theorem and Coupling-Induced Breaking at 
+\begin_inset Formula $m\to0^{+}$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+begin{theorem}[Total-Symmetry $3:1$ Ratio and Its Breaking for General $
+\backslash
+xi$]
+\end_layout
+
+\end_inset
+
+ In the massless limit 
+\begin_inset Formula $m\to0^{+}$
+\end_inset
+
+, set 
+\begin_inset Formula $\alpha\equiv(1-6\xi)^{2}$
+\end_inset
+
+.
+ If and only if 
+\begin_inset Formula $\alpha=1$
+\end_inset
+
+ (i.e., 
+\begin_inset Formula $\xi=0$
+\end_inset
+
+ or 
+\begin_inset Formula $\xi=1/3$
+\end_inset
+
+), the tidal noise kernel becomes totally symmetric in 
+\begin_inset Formula $(i,j,k,l)$
+\end_inset
+
+, enforcing 
+\begin_inset Formula 
+\begin{equation}
+\frac{\sigma_{\parallel}^{2}}{\sigma_{\perp}^{2}}=3\qquad\left(\frac{\Delta\xi_{\parallel}}{\Delta\xi_{\perp}}=\sqrt{3}\right)\label{eq:universal_3_1}
+\end{equation}
+
+\end_inset
+
+for any isotropic spatial profile 
+\begin_inset Formula $f(|\mathbf{x}|)$
+\end_inset
+
+ and any temporal response 
+\begin_inset Formula $r(\tau)$
+\end_inset
+
+ yielding convergent integrals.
+ For 
+\begin_inset Formula $\alpha\neq1$
+\end_inset
+
+, universality breaks and 
+\begin_inset Formula $\sigma_{\parallel}^{2}/\sigma_{\perp}^{2}$
+\end_inset
+
+ depends on the detector aspect ratio.
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{theorem}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Proof
+At 
+\begin_inset Formula $m\to0^{+}$
+\end_inset
+
+ in
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:tidal_kernel"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+, the coefficient of 
+\begin_inset Formula $(A_{ik}A_{jl}+A_{il}A_{jk})$
+\end_inset
+
+ is 
+\begin_inset Formula $\frac{\pi G^{2}}{30}$
+\end_inset
+
+, while the coefficient of 
+\begin_inset Formula $A_{ij}A_{kl}$
+\end_inset
+
+ is 
+\begin_inset Formula $\pi G^{2}\left(\frac{\alpha}{18}-\frac{1}{45}\right)$
+\end_inset
+
+.
+ These coincide if and only if 
+\begin_inset Formula $\alpha=1$
+\end_inset
+
+, giving 
+\begin_inset Formula $\widehat{N}_{ij,kl}^{(\mathcal{E})}=\theta(s)\frac{\pi G^{2}}{30}(A_{ik}A_{jl}+A_{il}A_{jk}+A_{ij}A_{kl})$
+\end_inset
+
+.
+ Upon 
+\begin_inset Formula $S^{2}$
+\end_inset
+
+ averaging, the unique totally symmetric isotropic rank-4 tensor is proportional
+ to 
+\begin_inset Formula $(\delta_{ij}\delta_{kl}+\delta_{ik}\delta_{jl}+\delta_{il}\delta_{jk})$
+\end_inset
+
+, whose contraction with 
+\begin_inset Formula $n^{j}n^{l}$
+\end_inset
+
+ yields 
+\begin_inset Formula $(\delta_{ik}-n_{i}n_{k})+3n_{i}n_{k}$
+\end_inset
+
+ pointwise in 
+\begin_inset Formula $(\omega,p)$
+\end_inset
+
+ prior to smearing integration.
+ 
+\end_layout
+
+\begin_layout Standard
+We note that in the vacuum this 
+\begin_inset Formula $3:1$
+\end_inset
+
+ total symmetry at 
+\begin_inset Formula $\xi\in\{0,1/3\}$
+\end_inset
+
+ is fragile against any nonzero mass 
+\begin_inset Formula $m>0$
+\end_inset
+
+: because 
+\begin_inset Formula $\beta(s)^{5}\neq\beta(s)$
+\end_inset
+
+ and 
+\begin_inset Formula $2m^{2}/s\neq0$
+\end_inset
+
+ in
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:tidal_kernel"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+, four-index symmetry is broken pointwise for all 
+\begin_inset Formula $m>0$
+\end_inset
+
+.
+ This vacuum fragility stands in sharp contrast to the finite-temperature
+ Landau mechanism established in Sec.
+\begin_inset space ~
+\end_inset
+
+VI.B, which restores 
+\begin_inset Formula $\sigma_{\parallel}^{2}/\sigma_{\perp}^{2}\to3$
+\end_inset
+
+ for all 
+\begin_inset Formula $m\ge0$
+\end_inset
+
+ and all 
+\begin_inset Formula $\xi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+For the quasistatic Gaussian benchmark 
+\begin_inset Formula $f_{\sigma}(\mathbf{x})=(2\pi\sigma^{2})^{-3/2}\ee^{-\mathbf{x}^{2}/(2\sigma^{2})}$
+\end_inset
+
+ and 
+\begin_inset Formula $r_{T}(\tau)=\frac{T}{\sqrt{2\pi}}\ee^{-\tau^{2}/(2T^{2})}$
+\end_inset
+
+, the massless ratio for general 
+\begin_inset Formula $\alpha=(1-6\xi)^{2}$
+\end_inset
+
+ interpolates smoothly with 
+\begin_inset Formula $\tau\equiv T/\sigma$
+\end_inset
+
+ between the exact asymptotic limits 
+\begin_inset Formula 
+\begin{equation}
+\lim_{\tau\to0}\frac{\sigma_{\parallel}^{2}}{\sigma_{\perp}^{2}}=\frac{4+5\alpha}{3},\qquad\lim_{\tau\to\infty}\frac{\sigma_{\parallel}^{2}}{\sigma_{\perp}^{2}}=\frac{96+120\alpha}{67+5\alpha}.\label{eq:tau_limits}
+\end{equation}
+
+\end_inset
+
+In particular, at conformal coupling 
+\begin_inset Formula $\xi=1/6$
+\end_inset
+
+ (
+\begin_inset Formula $\alpha=0$
+\end_inset
+
+), the spin-0 channel vanishes and 
+\begin_inset Formula $\sigma_{\parallel}^{2}/\sigma_{\perp}^{2}$
+\end_inset
+
+ rises monotonically from 
+\begin_inset Formula $4/3\approx1.333$
+\end_inset
+
+ (
+\begin_inset Formula $\tau\ll1$
+\end_inset
+
+) through 
+\begin_inset Formula $1.379$
+\end_inset
+
+ (
+\begin_inset Formula $\tau=1$
+\end_inset
+
+) to 
+\begin_inset Formula $96/67\approx1.433$
+\end_inset
+
+ (
+\begin_inset Formula $\tau\gg1$
+\end_inset
+
+), as illustrated in Fig.
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:anisotropy_tau"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement !t
+wide true
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+centering
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Graphics
+	filename fig1_anisotropy_tau.pdf
+	width 78text%
+
+\end_inset
+
+ 
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Massless-limit (
+\begin_inset Formula $m\to0^{+}$
+\end_inset
+
+) directional anisotropy ratio 
+\begin_inset Formula $\sigma_{\parallel}^{2}/\sigma_{\perp}^{2}$
+\end_inset
+
+ as a function of 
+\begin_inset Formula $\tau=T/\sigma$
+\end_inset
+
+ for Gaussian smearing across curvature couplings 
+\begin_inset Formula $\xi$
+\end_inset
+
+.
+ Universality (
+\begin_inset Formula $\sigma_{\parallel}^{2}/\sigma_{\perp}^{2}=3$
+\end_inset
+
+) holds exclusively along the 
+\begin_inset Formula $\alpha=(1-6\xi)^{2}=1$
+\end_inset
+
+ line (
+\begin_inset Formula $\xi=0,1/3$
+\end_inset
+
+), whereas conformal coupling (
+\begin_inset Formula $\xi=1/6,\alpha=0$
+\end_inset
+
+) and non-minimal couplings (
+\begin_inset Formula $\xi=1/12,1/2$
+\end_inset
+
+) exhibit explicit 
+\begin_inset Formula $\tau$
+\end_inset
+
+-dependence matching the exact limits in Eq.
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:tau_limits"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+.
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:anisotropy_tau"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Gaussian Single-Integral Reduction and the Three Asymptotic Regimes
+\end_layout
+
+\begin_layout Standard
+With 
+\begin_inset Formula $a\equiv T^{2}+\sigma^{2}$
+\end_inset
+
+ and the Tricomi confluent hypergeometric integrals (
+\begin_inset Formula $n\in\{0,1,2\}$
+\end_inset
+
+) 
+\begin_inset Formula 
+\begin{align}
+J_{n}(s;a) & \equiv\int_{0}^{\infty}\dd p\,\frac{p^{2+2n}\ee^{-ap^{2}}}{\sqrt{p^{2}+s}}\nonumber \\
+ & =\frac{1}{2}s^{n+1}\Gamma\!\left(n+\frac{3}{2}\right)U\!\left(n+\frac{3}{2},\,n+2,\,as\right),\label{eq:tricomi}
+\end{align}
+
+\end_inset
+
+substituting 
+\begin_inset Formula $\omega^{2}=s+p^{2}$
+\end_inset
+
+ reduces
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:covariance"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ to four exact one-dimensional spectral integrals: 
+\begin_inset Formula 
+\begin{align}
+\sigma_{\perp,(2)}^{2} & =\frac{L^{2}G^{2}T^{4}}{60\pi^{2}}\int_{4m^{2}}^{\infty}\dd s\,\ee^{-T^{2}s}\beta(s)^{5}\left[\frac{s^{2}}{2}J_{0}+\frac{2s}{3}J_{1}+\frac{19}{90}J_{2}\right],\label{eq:int_perp2}\\
+\sigma_{\parallel,(2)}^{2} & =\frac{L^{2}G^{2}T^{4}}{60\pi^{2}}\int_{4m^{2}}^{\infty}\dd s\,\ee^{-T^{2}s}\beta(s)^{5}\left[\frac{2s^{2}}{3}J_{0}+\frac{8s}{9}J_{1}+\frac{16}{45}J_{2}\right],\label{eq:int_para2}\\
+\sigma_{\perp,(0)}^{2} & =\frac{L^{2}G^{2}T^{4}}{72\pi^{2}}\int_{4m^{2}}^{\infty}\dd s\,\ee^{-T^{2}s}\!\left(1-6\xi+\frac{2m^{2}}{s}\right)^{\!2}\!\beta(s)\,\frac{J_{2}}{15},\label{eq:int_perp0}\\
+\sigma_{\parallel,(0)}^{2} & =\frac{L^{2}G^{2}T^{4}}{72\pi^{2}}\int_{4m^{2}}^{\infty}\dd s\,\ee^{-T^{2}s}\!\left(1-6\xi+\frac{2m^{2}}{s}\right)^{\!2}\!\beta(s)\nonumber \\
+ & \qquad\times\left[s^{2}J_{0}+\frac{4s}{3}J_{1}+\frac{8}{15}J_{2}\right].\label{eq:int_para0}
+\end{align}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Regime 1: Massless closed form (
+\begin_inset Formula $m\to0^{+}$
+\end_inset
+
+).
+
+\emph default
+ At 
+\begin_inset Formula $\alpha=1$
+\end_inset
+
+ (
+\begin_inset Formula $\xi\in\{0,1/3\}$
+\end_inset
+
+), changing variables to 
+\begin_inset Formula $u=\sqrt{1+s/p^{2}}$
+\end_inset
+
+ yields the exact closed form 
+\begin_inset Formula 
+\begin{equation}
+\sigma_{\perp}^{2}=\frac{1}{3}\sigma_{\parallel}^{2}=L^{2}\left(\frac{G}{\sigma^{2}}\right)^{2}\frac{\mathcal{N}(\tau)}{14400\pi^{2}\,\tau(1+\tau^{2})^{3}},\label{eq:massless_closed}
+\end{equation}
+
+\end_inset
+
+where 
+\begin_inset Formula $\mathcal{N}(\tau)=[45(\tau^{10}+1)+105(\tau^{8}+\tau^{2})+90(\tau^{6}+\tau^{4})]\arctan(1/\tau)-45\tau^{9}-90\tau^{7}-64\tau^{5}+90\tau^{3}+45\tau$
+\end_inset
+
+, with limits 
+\begin_inset Formula $\sigma_{\perp}^{2}\simeq\frac{L^{2}G^{2}}{640\pi\,\sigma^{3}T}$
+\end_inset
+
+ (
+\begin_inset Formula $\tau\ll1$
+\end_inset
+
+) and 
+\begin_inset Formula $\sigma_{\perp}^{2}\simeq\frac{2L^{2}G^{2}}{175\pi^{2}T^{4}}$
+\end_inset
+
+ (
+\begin_inset Formula $\tau\gg1$
+\end_inset
+
+).
+ For conformal coupling 
+\begin_inset Formula $\xi=1/6$
+\end_inset
+
+, the 
+\begin_inset Formula $\tau\ll1$
+\end_inset
+
+ transverse limit is unchanged while 
+\begin_inset Formula $\tau\gg1$
+\end_inset
+
+ gives 
+\begin_inset Formula $\sigma_{\perp}^{2}\simeq\frac{67L^{2}G^{2}}{6300\pi^{2}T^{4}}$
+\end_inset
+
+ and 
+\begin_inset Formula $\sigma_{\parallel}^{2}\simeq\frac{8L^{2}G^{2}}{525\pi^{2}T^{4}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Regime 2: Temporally heavy limit (
+\begin_inset Formula $mT\gg1$
+\end_inset
+
+ with 
+\begin_inset Formula $m\sqrt{T^{2}+\sigma^{2}}\gg1$
+\end_inset
+
+).
+
+\emph default
+ Expanding around 
+\begin_inset Formula $s=4m^{2}+\varepsilon$
+\end_inset
+
+ via Laplace's method yields exponential suppression governed solely by
+ 
+\begin_inset Formula $T$
+\end_inset
+
+ (since minimum energy occurs at 
+\begin_inset Formula $\mathbf{p}=\mathbf{0}$
+\end_inset
+
+, where 
+\begin_inset Formula $\ee^{-\sigma^{2}p^{2}}=1$
+\end_inset
+
+): 
+\begin_inset Formula 
+\begin{align}
+\sigma_{\parallel,(0)}^{2} & \simeq(1-4\xi)^{2}\frac{L^{2}G^{2}}{64\pi}\frac{m^{2}T}{(T^{2}+\sigma^{2})^{3/2}}\ee^{-4m^{2}T^{2}},\nonumber \\
+\sigma_{\perp,(0)}^{2} & \simeq(1-4\xi)^{2}\frac{L^{2}G^{2}}{4096\pi}\frac{T}{m^{2}(T^{2}+\sigma^{2})^{7/2}}\ee^{-4m^{2}T^{2}},\label{eq:heavy_0}\\
+\sigma_{\perp,(2)}^{2} & \simeq\frac{L^{2}G^{2}}{1024\pi}\frac{\ee^{-4m^{2}T^{2}}}{m^{2}(T^{2}+\sigma^{2})^{3/2}T^{3}},\qquad\sigma_{\parallel,(2)}^{2}\simeq\frac{4}{3}\sigma_{\perp,(2)}^{2}.\label{eq:heavy_2}
+\end{align}
+
+\end_inset
+
+For every 
+\begin_inset Formula $\xi\neq1/4$
+\end_inset
+
+ (including massive conformal scalars 
+\begin_inset Formula $\xi=1/6$
+\end_inset
+
+, where 
+\begin_inset Formula $(1-4\xi)^{2}=1/9$
+\end_inset
+
+), spin-0 dominates longitudinally while spin-2 dominates transversely,
+ producing the steep anisotropy growth 
+\begin_inset Formula 
+\begin{equation}
+\frac{\sigma_{\parallel}^{2}}{\sigma_{\perp}^{2}}\simeq\frac{16(1-4\xi)^{2}(mT)^{4}}{1+\dfrac{(1-4\xi)^{2}T^{4}}{4(T^{2}+\sigma^{2})^{2}}}.\label{eq:heavy_ratio}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Regime 3: Short-time regime (
+\begin_inset Formula $T\ll\sigma$
+\end_inset
+
+ with 
+\begin_inset Formula $mT\lesssim1$
+\end_inset
+
+).
+
+\emph default
+ Even when 
+\begin_inset Formula $m\sigma\gg1$
+\end_inset
+
+, short temporal resolution 
+\begin_inset Formula $T\ll\sigma$
+\end_inset
+
+ keeps 
+\begin_inset Formula $p^{2}\ll s$
+\end_inset
+
+ on the effective support so that 
+\begin_inset Formula $J_{n}(s;\sigma^{2})\simeq\frac{\Gamma(n+3/2)}{2\sigma^{3+2n}\sqrt{s}}$
+\end_inset
+
+.
+ Setting 
+\begin_inset Formula $z=T^{2}s$
+\end_inset
+
+ gives 
+\begin_inset Formula 
+\begin{align}
+\sigma_{\perp}^{2} & \simeq\frac{L^{2}G^{2}}{\sigma^{3}T}\frac{F_{2}(mT)}{480\pi^{3/2}},\nonumber \\
+\sigma_{\parallel}^{2} & \simeq\frac{L^{2}G^{2}}{\sigma^{3}T}\left[\frac{F_{2}(mT)}{360\pi^{3/2}}+\frac{F_{0}^{(\xi)}(mT)}{288\pi^{3/2}}\right],\label{eq:short_time}
+\end{align}
+
+\end_inset
+
+where 
+\begin_inset Formula $F_{2}(u)=\int_{4u^{2}}^{\infty}\dd z\,\ee^{-z}z^{3/2}(1-4u^{2}/z)^{5/2}$
+\end_inset
+
+ and 
+\begin_inset Formula $F_{0}^{(\xi)}(u)=\int_{4u^{2}}^{\infty}\dd z\,\ee^{-z}z^{3/2}(1-6\xi+2u^{2}/z)^{2}\sqrt{1-4u^{2}/z}$
+\end_inset
+
+.
+ Thus large spatial smearing 
+\begin_inset Formula $m\sigma\gg1$
+\end_inset
+
+ does 
+\emph on
+not
+\emph default
+ induce exponential 
+\begin_inset Formula $\ee^{-4m^{2}\sigma^{2}}$
+\end_inset
+
+ decoupling.
+\end_layout
+
+\begin_layout Subsection
+Temporal-Window Sensitivity: Gaussian vs.
+\begin_inset space \space{}
+\end_inset
+
+Strictly Causal Power-Law Response
+\end_layout
+
+\begin_layout Standard
+By the Paley–Wiener theorem, no compactly supported smooth causal switching
+ function can decay as 
+\begin_inset Formula $\ee^{-T^{2}\omega^{2}}$
+\end_inset
+
+ in frequency space.
+ To separate universal physics from Gaussian artifacts, we evaluate
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:covariance"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ using a 
+\series bold
+strictly causal 
+\begin_inset Formula $C^{2}$
+\end_inset
+
+ temporal response
+\series default
+ with power-law frequency tail: 
+\begin_inset Formula 
+\begin{equation}
+r_{T}^{\mathrm{caus}}(\tau)=\theta(\tau)\frac{\tau^{3}}{6T^{2}}\ee^{-\tau/T}\implies|\tilde{r}_{T}^{\mathrm{caus}}(\omega)|^{2}=\frac{T^{4}}{(1+\omega^{2}T^{2})^{4}}.\label{eq:causal_filter}
+\end{equation}
+
+\end_inset
+
+As shown in Fig.
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:regimes"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+(a) and Table
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:causal"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ (Appendix
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "app:benchmarks"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+), at 
+\begin_inset Formula $m=0$
+\end_inset
+
+ and 
+\begin_inset Formula $\xi=0$
+\end_inset
+
+ the causal filter reproduces 
+\begin_inset Formula $\sigma_{\parallel}^{2}/\sigma_{\perp}^{2}=3.000$
+\end_inset
+
+ identically, confirming Theorem
+\begin_inset space ~
+\end_inset
+
+1.
+ At 
+\begin_inset Formula $mT\gg1$
+\end_inset
+
+, exponential 
+\begin_inset Formula $\ee^{-4m^{2}T^{2}}$
+\end_inset
+
+ suppression disappears and is replaced by power-law decay 
+\begin_inset Formula $\propto(mT)^{-3}$
+\end_inset
+
+ for 
+\begin_inset Formula $\sigma_{\perp,(2)}^{2},\sigma_{\parallel,(2)}^{2},\sigma_{\parallel,(0)}^{2}$
+\end_inset
+
+ and 
+\begin_inset Formula $(mT)^{-7}$
+\end_inset
+
+ for 
+\begin_inset Formula $\sigma_{\perp,(0)}^{2}$
+\end_inset
+
+; nevertheless, 
+\series bold
+both temporal 
+\begin_inset Formula $mT$
+\end_inset
+
+ control and the spin-0 longitudinal / spin-2 transverse directional split
+ persist
+\series default
+, raising 
+\begin_inset Formula $\sigma_{\parallel}^{2}/\sigma_{\perp}^{2}$
+\end_inset
+
+ from 
+\begin_inset Formula $3$
+\end_inset
+
+ to a saturated plateau 
+\begin_inset Formula $\approx9.73$
+\end_inset
+
+ (
+\begin_inset Formula $\sigma_{\parallel,(0)}^{2}/\sigma_{\parallel,(2)}^{2}\to6.30$
+\end_inset
+
+).
+ Temporal control by 
+\begin_inset Formula $mT$
+\end_inset
+
+ (rather than 
+\begin_inset Formula $m\sigma$
+\end_inset
+
+) and the spin-0/spin-2 directional dominance split are therefore robust
+ properties of the tidal noise kernel itself, whereas the specific exponential
+ factor 
+\begin_inset Formula $\ee^{-4m^{2}T^{2}}$
+\end_inset
+
+ and 
+\begin_inset Formula $(mT)^{4}$
+\end_inset
+
+ anisotropy growth are properties of the Gaussian filter.
+\end_layout
+
+\begin_layout Standard
+Finally, evaluating the full underdamped resonant detector
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:detector_ode"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ with 
+\begin_inset Formula $|\tilde{r}_{\mathrm{res}}(\omega)|^{2}=\ee^{-T^{2}\omega^{2}}/[(\Omega_{0}^{2}-\omega^{2})^{2}+4\gamma^{2}\omega^{2}]$
+\end_inset
+
+ (
+\begin_inset Formula $Q=\Omega_{0}/(2\gamma)$
+\end_inset
+
+, 
+\begin_inset Formula $m\sigma=1$
+\end_inset
+
+, 
+\begin_inset Formula $T=0.5\sigma$
+\end_inset
+
+) as 
+\begin_inset Formula $\Omega_{0}$
+\end_inset
+
+ sweeps across the pair-creation threshold 
+\begin_inset Formula $2m$
+\end_inset
+
+ directly exposes the 
+\begin_inset Formula $\beta$
+\end_inset
+
+ vs.
+\begin_inset space \space{}
+\end_inset
+
+
+\begin_inset Formula $\beta^{5}$
+\end_inset
+
+ hierarchy (Fig.
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:resonant_peak"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+).
+ For minimal coupling (
+\begin_inset Formula $\xi=0,Q=5$
+\end_inset
+
+), 
+\begin_inset Formula $\sigma_{\parallel}^{2}/\sigma_{\perp}^{2}$
+\end_inset
+
+ rises from 
+\begin_inset Formula $13.54$
+\end_inset
+
+ at 
+\begin_inset Formula $\Omega_{0}/(2m)=0.5$
+\end_inset
+
+ to a sharp 
+\series bold
+resonant anisotropy peak
+\series default
+ of 
+\begin_inset Formula $24.72$
+\end_inset
+
+ just above threshold at 
+\begin_inset Formula $\Omega_{0}/(2m)=1.1$
+\end_inset
+
+, before relaxing to 
+\begin_inset Formula $6.43$
+\end_inset
+
+ at 
+\begin_inset Formula $\Omega_{0}/(2m)=2.0$
+\end_inset
+
+; conformal coupling (
+\begin_inset Formula $\xi=1/6,Q=5$
+\end_inset
+
+) likewise peaks at 
+\begin_inset Formula $3.06$
+\end_inset
+
+ at 
+\begin_inset Formula $\Omega_{0}/(2m)=1.1$
+\end_inset
+
+.
+ In stark contrast, at the threshold-cancellation coupling 
+\begin_inset Formula $\xi=1/4$
+\end_inset
+
+, 
+\begin_inset Formula $\rho_{0}^{(1/4)}(s)\propto\beta(s)^{5}$
+\end_inset
+
+ matches the spin-2 threshold power and the resonant peak vanishes identically
+ (
+\begin_inset Formula $\sigma_{\parallel}^{2}/\sigma_{\perp}^{2}\approx1.75$
+\end_inset
+
+ across the entire sweep).
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement !t
+wide true
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+centering
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Graphics
+	filename fig3_resonant_threshold.pdf
+	width 78text%
+
+\end_inset
+
+ 
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Directional anisotropy ratio 
+\begin_inset Formula $\sigma_{\parallel}^{2}/\sigma_{\perp}^{2}$
+\end_inset
+
+ of the underdamped resonant detector
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:detector_ode"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ as a function of 
+\begin_inset Formula $\Omega_{0}/(2m)$
+\end_inset
+
+ at 
+\begin_inset Formula $m\sigma=1,T=0.5\sigma$
+\end_inset
+
+.
+ Tuning 
+\begin_inset Formula $\Omega_{0}$
+\end_inset
+
+ across the pair-creation threshold 
+\begin_inset Formula $2m$
+\end_inset
+
+ produces a pronounced anisotropy peak just above threshold for 
+\begin_inset Formula $\xi=0$
+\end_inset
+
+ (
+\begin_inset Formula $Q=5$
+\end_inset
+
+ and 
+\begin_inset Formula $Q=2$
+\end_inset
+
+) and 
+\begin_inset Formula $\xi=1/6$
+\end_inset
+
+ (
+\begin_inset Formula $Q=5$
+\end_inset
+
+), whereas at the threshold-cancellation coupling 
+\begin_inset Formula $\xi=1/4$
+\end_inset
+
+ the peak disappears identically.
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:resonant_peak"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement !t
+wide true
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+centering
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Graphics
+	filename fig2_heavy_and_short_time.pdf
+	width 100text%
+
+\end_inset
+
+ 
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+(a) Directional anisotropy ratio 
+\begin_inset Formula $\sigma_{\parallel}^{2}/\sigma_{\perp}^{2}$
+\end_inset
+
+ vs.
+\begin_inset space \space{}
+\end_inset
+
+
+\begin_inset Formula $mT$
+\end_inset
+
+ at 
+\begin_inset Formula $T=\sigma$
+\end_inset
+
+, comparing exact Gaussian integrals
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:int_perp2"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+–
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:int_para0"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ for 
+\begin_inset Formula $\xi=0$
+\end_inset
+
+ and 
+\begin_inset Formula $\xi=1/6$
+\end_inset
+
+ against the heavy-mass asymptote
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:heavy_ratio"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ and against the strictly causal power-law filter
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:causal_filter"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+.
+ (b) Short-time regime (
+\begin_inset Formula $T\ll\sigma$
+\end_inset
+
+, 
+\begin_inset Formula $\tau=5\times10^{-3}$
+\end_inset
+
+): exact rescaled variances vs.
+\begin_inset space \space{}
+\end_inset
+
+analytic Eq.
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:short_time"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ up to 
+\begin_inset Formula $m\sigma=320$
+\end_inset
+
+, demonstrating complete absence of 
+\begin_inset Formula $\ee^{-4m^{2}\sigma^{2}}$
+\end_inset
+
+ suppression.
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:regimes"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Gauge-Invariant Interferometer Readout Dictionary and Filter Independence
+\end_layout
+
+\begin_layout Standard
+To connect the local geodesic-deviation variances 
+\begin_inset Formula $(\sigma_{\parallel}^{2},\sigma_{\perp}^{2})$
+\end_inset
+
+ directly to a gauge-invariant optical readout without relying on an idealized
+ spring-mass detector, consider a two-arm L-shaped interferometer with orthogona
+l arms of length 
+\begin_inset Formula $L$
+\end_inset
+
+ along 
+\begin_inset Formula $\hat{\mathbf{x}}$
+\end_inset
+
+ and 
+\begin_inset Formula $\hat{\mathbf{y}}$
+\end_inset
+
+ in the long-wavelength regime (
+\begin_inset Formula $kL\ll1$
+\end_inset
+
+).
+ The proper arm-length strains 
+\begin_inset Formula $\delta L_{x}/L$
+\end_inset
+
+ and 
+\begin_inset Formula $\delta L_{y}/L$
+\end_inset
+
+ sample 
+\begin_inset Formula $\mathcal{E}_{xx}$
+\end_inset
+
+ and 
+\begin_inset Formula $\mathcal{E}_{yy}$
+\end_inset
+
+, respectively.
+ For any isotropic symmetric tidal tensor 
+\begin_inset Formula $\mathcal{E}_{ij}$
+\end_inset
+
+ with 
+\begin_inset Formula $I_{\parallel}=\langle\mathcal{E}_{xx}^{2}\rangle$
+\end_inset
+
+ and 
+\begin_inset Formula $I_{\perp}=\langle\mathcal{E}_{xy}^{2}\rangle$
+\end_inset
+
+, 
+\begin_inset Formula $SO(3)$
+\end_inset
+
+ trace invariance enforces the exact cross-arm covariance 
+\begin_inset Formula $\langle\mathcal{E}_{xx}\mathcal{E}_{yy}\rangle=I_{\parallel}-2I_{\perp}$
+\end_inset
+
+ (formally verified by 
+\family typewriter
+interferometer_michelson_sum_diff_dictionary
+\family default
+ in Lean
+\begin_inset space ~
+\end_inset
+
+4).
+ Consequently, the Michelson differential readout and the sum-arm (breathing)
+ readout obey 
+\begin_inset Formula 
+\begin{align}
+\langle(\delta L_{x}-\delta L_{y})^{2}\rangle & \propto4\,\sigma_{\perp}^{2},\qquad\langle(\delta L_{x}+\delta L_{y})^{2}\rangle\propto4(\sigma_{\parallel}^{2}-\sigma_{\perp}^{2}),\nonumber \\
+\frac{\langle(\delta L_{x}+\delta L_{y})^{2}\rangle}{\langle(\delta L_{x}-\delta L_{y})^{2}\rangle} & =\frac{\sigma_{\parallel}^{2}}{\sigma_{\perp}^{2}}-1.
+\end{align}
+
+\end_inset
+
+Pure Weyl or active graviton noise (
+\begin_inset Formula $\sigma_{\parallel}^{2}/\sigma_{\perp}^{2}=4/3$
+\end_inset
+
+) therefore produces a sum-to-differential ratio of 
+\begin_inset Formula $1/3$
+\end_inset
+
+, whereas thermal Landau-channel passive noise (
+\begin_inset Formula $\sigma_{\parallel}^{2}/\sigma_{\perp}^{2}=3$
+\end_inset
+
+) yields 
+\begin_inset Formula $2$
+\end_inset
+
+—a 
+\begin_inset Formula $6\times$
+\end_inset
+
+ gauge-invariant contrast.
+ Moreover, because the threshold coefficient of 
+\begin_inset Formula $\rho_{0}^{(\xi)}(s)$
+\end_inset
+
+ near 
+\begin_inset Formula $s=4m^{2}$
+\end_inset
+
+ is proportional to 
+\begin_inset Formula $(1-4\xi)^{2}$
+\end_inset
+
+, the exact silence of the resonant threshold peak at 
+\begin_inset Formula $\xi=1/4$
+\end_inset
+
+ is strictly independent of the temporal detector filter 
+\begin_inset Formula $r_{T}(t)$
+\end_inset
+
+ within the free Minkowski vacuum (
+\family typewriter
+threshold_xi_quarter_window_independence
+\family default
+, proved over exact rationals 
+\begin_inset Formula $4\xi=1$
+\end_inset
+
+); it is lifted at finite temperature 
+\begin_inset Formula $T_{\mathrm{th}}>0$
+\end_inset
+
+ by the Landau channel.
+\end_layout
+
+\begin_layout Section
+Thermal-State Passive Tidal Fluctuations, Landau Channel, and Universal
+ 
+\begin_inset Formula $3:1$
+\end_inset
+
+ Restoration
+\end_layout
+
+\begin_layout Subsection
+Thermal Wightman Function, Two-Channel Decomposition, and Tidal Vertex
+\end_layout
+
+\begin_layout Standard
+In a thermal equilibrium state at temperature 
+\begin_inset Formula $T_{\mathrm{th}}=\beta_{\mathrm{th}}^{-1}$
+\end_inset
+
+ with bath rest frame 
+\begin_inset Formula $u_{\mathrm{th}}^{\mu}=(1,\mathbf{0})$
+\end_inset
+
+ coinciding with the static laboratory observer, the momentum-space Wightman
+ function is 
+\begin_inset Formula 
+\begin{equation}
+\widehat{W}_{\beta_{\mathrm{th}}}(p)=2\pi\delta(p^{2}-m^{2})\Big[\theta(p^{0})\big(1+n_{B}(p^{0})\big)+\theta(-p^{0})n_{B}(|p^{0}|)\Big],\label{eq:thermal_W}
+\end{equation}
+
+\end_inset
+
+where 
+\begin_inset Formula $n_{B}(E)\equiv(\ee^{E/T_{\mathrm{th}}}-1)^{-1}$
+\end_inset
+
+.
+ By Wick's theorem, the connected thermal symmetric stress-energy noise
+ kernel 
+\begin_inset Formula $\widehat{N}_{\beta_{\mathrm{th}}}^{T,(\xi)}(k)=\frac{1}{2}[\widehat{Q}_{\beta_{\mathrm{th}}}^{(\xi)}(k)+\widehat{Q}_{\beta_{\mathrm{th}}}^{(\xi)}(-k)]$
+\end_inset
+
+ splits into two kinematically disjoint channels: 
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+setlength{
+\backslash
+itemsep}{1pt}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+setlength{
+\backslash
+parskip}{0pt}
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+Pair creation/annihilation (
+\begin_inset Formula $s=k^{2}\ge4m^{2}$
+\end_inset
+
+, 
+\begin_inset Formula $|\omega|>|\mathbf{k}|$
+\end_inset
+
+):
+\series default
+ Both internal momenta carry the same energy sign (
+\begin_inset Formula $k=p+q$
+\end_inset
+
+), modifying the vacuum phase-space integrand by the thermal multiplier
+ 
+\begin_inset Formula 
+\begin{equation}
+M_{\mathrm{pair}}(E_{\mathbf{p}},E_{\mathbf{q}})=1+n_{B}(E_{\mathbf{p}})+n_{B}(E_{\mathbf{q}})+2n_{B}(E_{\mathbf{p}})n_{B}(E_{\mathbf{q}}).\label{eq:M_pair}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+Thermal Landau scattering (
+\begin_inset Formula $s=k^{2}<0$
+\end_inset
+
+, 
+\begin_inset Formula $|\omega|<|\mathbf{k}|$
+\end_inset
+
+):
+\series default
+ One thermal quantum is absorbed and one emitted (
+\begin_inset Formula $k=p-q'$
+\end_inset
+
+, with 
+\begin_inset Formula $E_{\mathbf{q}'}=E_{\mathbf{p}}-\omega$
+\end_inset
+
+).
+ Distinguishable initial/final states remove the identical-particle symmetry
+ factor 
+\begin_inset Formula $1/2$
+\end_inset
+
+, yielding the multiplier (relative to the vacuum normalization) 
+\begin_inset Formula 
+\begin{equation}
+M_{\mathrm{Landau}}(E_{\mathbf{p}},E_{\mathbf{q}'})=2\Big[n_{B}(E_{\mathbf{p}})+n_{B}(E_{\mathbf{q}'})+2n_{B}(E_{\mathbf{p}})n_{B}(E_{\mathbf{q}'})\Big],\label{eq:M_landau}
+\end{equation}
+
+\end_inset
+
+integrated over 
+\begin_inset Formula $E_{\mathbf{p}}\ge E_{\min}(\omega,|\mathbf{k}|)\equiv\frac{1}{2}\big(\omega+|\mathbf{k}|\sqrt{1+4m^{2}/|s|}\big)$
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Standard
+Crucially, on-shell vertex conservation 
+\begin_inset Formula $k^{\mu}V_{\mu\nu}^{(\xi)}(p,\pm q)=0$
+\end_inset
+
+ holds identically in both channels.
+ Projecting the two-particle vertex
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:vertex"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ directly onto the fixed-observer tidal tensor via 
+\begin_inset Formula $\mathcal{L}_{ij}^{\mu\nu}(k)=D_{ij}^{\alpha\beta}J_{\alpha\beta}{}^{\mu\nu}$
+\end_inset
+
+ and using 
+\begin_inset Formula $k_{\mu}r_{i}^{\mu}=0$
+\end_inset
+
+ (hence 
+\begin_inset Formula $r_{i}\cdot q=-r_{i}\cdot p$
+\end_inset
+
+) gives the exact 
+\series bold
+tidal vertex
+\series default
+ valid across both 
+\begin_inset Formula $s>0$
+\end_inset
+
+ and 
+\begin_inset Formula $s<0$
+\end_inset
+
+: 
+\begin_inset Formula 
+\begin{align}
+\mathcal{V}_{ij}^{(\xi)}(p,q) & \equiv\mathcal{L}_{ij}^{\mu\nu}(k)\,V_{\mu\nu}^{(\xi)}(p,q)\nonumber \\
+ & =-(r_{i}\cdot p)(r_{j}\cdot p)+\frac{1}{2}(\xi s-m^{2})A_{ij}(k).\label{eq:tidal_vertex}
+\end{align}
+
+\end_inset
+
+For any symmetric 
+\begin_inset Formula $3\times3$
+\end_inset
+
+ tidal matrix 
+\begin_inset Formula $\mathcal{V}_{ij}$
+\end_inset
+
+, averaging 
+\begin_inset Formula $n^{j}n^{l}\mathcal{V}_{ij}\mathcal{V}_{kl}$
+\end_inset
+
+ over the 
+\begin_inset Formula $S^{2}$
+\end_inset
+
+ orientation of 
+\begin_inset Formula $\hat{\mathbf{k}}$
+\end_inset
+
+ yields exact rotational invariants 
+\begin_inset Formula 
+\begin{equation}
+I_{\parallel}(\mathcal{V})=\frac{(\mathrm{Tr}\,\mathcal{V})^{2}+2\,\mathrm{Tr}(\mathcal{V}^{2})}{15s^{2}},\qquad I_{\perp}(\mathcal{V})=\frac{3\,\mathrm{Tr}(\mathcal{V}^{2})-(\mathrm{Tr}\,\mathcal{V})^{2}}{30s^{2}}.\label{eq:V_invariants}
+\end{equation}
+
+\end_inset
+
+As 
+\begin_inset Formula $s\to0^{-}$
+\end_inset
+
+ (approaching the light cone from the Landau side), collinear kinematics
+ enforces 
+\begin_inset Formula $r_{i}\cdot p=O(\sqrt{|s|})$
+\end_inset
+
+ for 
+\begin_inset Formula $m=0$
+\end_inset
+
+, so 
+\begin_inset Formula $\mathcal{V}_{ij}=O(s)$
+\end_inset
+
+ and 
+\begin_inset Formula $I_{\perp,\parallel}$
+\end_inset
+
+ remain strictly 
+\begin_inset Formula $O(1)$
+\end_inset
+
+ finite; for 
+\begin_inset Formula $m>0$
+\end_inset
+
+, 
+\begin_inset Formula $E_{\min}\sim m|\mathbf{k}|/\sqrt{|s|}\to\infty$
+\end_inset
+
+ suppresses 
+\begin_inset Formula $n_{B}(E_{\min})$
+\end_inset
+
+ exponentially faster than any power of 
+\begin_inset Formula $s$
+\end_inset
+
+.
+ Thus the thermal tidal noise kernel is completely free of light-cone pinch
+ singularities.
+\end_layout
+
+\begin_layout Subsection
+Thermal Restoration of Universal 
+\begin_inset Formula $3:1$
+\end_inset
+
+ Anisotropy and Fifth-Power Scaling Law
+\end_layout
+
+\begin_layout Standard
+In the Minkowski vacuum (
+\begin_inset Formula $T_{\mathrm{th}}=0$
+\end_inset
+
+), the timelike support 
+\begin_inset Formula $s\ge4m^{2}$
+\end_inset
+
+ forbids access to 
+\begin_inset Formula $|\omega|<|\mathbf{k}|$
+\end_inset
+
+, breaking 
+\begin_inset Formula $3:1$
+\end_inset
+
+ universality whenever 
+\begin_inset Formula $(1-6\xi)^{2}\neq1$
+\end_inset
+
+ or 
+\begin_inset Formula $m>0$
+\end_inset
+
+.
+ Opening the spacelike Landau channel reverses this behavior completely:
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+begin{theorem}[Thermal Landau Restoration of $3:1$ Anisotropy and $T_
+\backslash
+mathrmth^5$ Law]
+\end_layout
+
+\end_inset
+
+ For any free real scalar field of mass 
+\begin_inset Formula $m\ge0$
+\end_inset
+
+ and arbitrary curvature coupling 
+\begin_inset Formula $\xi\in\mathbb{R}$
+\end_inset
+
+ in a thermal bath at temperature 
+\begin_inset Formula $T_{\mathrm{th}}\gg\sigma^{-1},T^{-1},m$
+\end_inset
+
+: 
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+setlength{
+\backslash
+itemsep}{1pt}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+setlength{
+\backslash
+parskip}{0pt}
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Enumerate
+
+\series bold
+Rank-1 Eikonal Factorization:
+\series default
+ In the high-temperature Landau regime (
+\begin_inset Formula $E\gg|\mathbf{k}|,\omega$
+\end_inset
+
+), the rescaled tidal vertex collapses to a unit-norm rank-1 projector for
+ 
+\emph on
+every
+\emph default
+ 
+\begin_inset Formula $y\equiv\omega/|\mathbf{k}|\in[0,1)$
+\end_inset
+
+ (in coordinates with 
+\begin_inset Formula $\mathbf{k}=k\hat{\mathbf{z}}$
+\end_inset
+
+ and azimuthal angle 
+\begin_inset Formula $\phi=0$
+\end_inset
+
+): 
+\begin_inset Formula 
+\begin{align}
+\frac{\mathcal{V}_{ij}^{(\xi)}(p,q)}{s} & =E^{2}\,\hat{w}_{i}\hat{w}_{j}+O(kE),\nonumber \\
+\hat{\mathbf{w}} & \equiv\big(y,\,0,\,\sqrt{1-y^{2}}\big),\qquad|\hat{\mathbf{w}}|=1,\label{eq:rank1_factorization}
+\end{align}
+
+\end_inset
+
+independently of 
+\begin_inset Formula $(\xi,m)$
+\end_inset
+
+.
+ Physically, each ultrarelativistic thermal quantum delivers a rank-1 eikonal
+ tidal impulse along 
+\begin_inset Formula $\hat{\mathbf{w}}$
+\end_inset
+
+, enforcing 
+\begin_inset Formula $\mathrm{Tr}(\mathcal{V}/s)=E^{2}$
+\end_inset
+
+, 
+\begin_inset Formula $\mathrm{Tr}((\mathcal{V}/s)^{2})=E^{4}$
+\end_inset
+
+, and hence 
+\begin_inset Formula $\sigma_{\parallel}^{2}/\sigma_{\perp}^{2}\to3$
+\end_inset
+
+ universally for every 
+\begin_inset Formula $(m,\xi,\tau)$
+\end_inset
+
+ and any admissible temporal response 
+\begin_inset Formula $r(\tau)$
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Enumerate
+For the Gaussian detector, integrating the Bose–Einstein energy moment 
+\begin_inset Formula $\int_{0}^{\infty}\dd E\,E^{4}\,n_{B}(E)[1+n_{B}(E)]=\frac{4\pi^{4}}{15}T_{\mathrm{th}}^{5}$
+\end_inset
+
+ yields the closed-form fifth-power thermal law 
+\begin_inset Formula 
+\begin{equation}
+\sigma_{\perp}^{2}=\frac{1}{3}\sigma_{\parallel}^{2}\simeq\frac{16\pi^{5/2}}{225}\,L^{2}G^{2}\,\frac{T^{4}T_{\mathrm{th}}^{5}}{\sigma^{2}\sqrt{\sigma^{2}+T^{2}}}.\label{eq:thermal_T5}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{theorem}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Proof
+Aligning 
+\begin_inset Formula $\mathbf{k}=k\hat{\mathbf{z}}$
+\end_inset
+
+ with 
+\begin_inset Formula $y\equiv\omega/k\in[0,1)$
+\end_inset
+
+ and 
+\begin_inset Formula $s=-k^{2}(1-y^{2})$
+\end_inset
+
+, the on-shell condition 
+\begin_inset Formula $k\cdot p=s/2$
+\end_inset
+
+ gives 
+\begin_inset Formula $p_{z}=yE+O(k)$
+\end_inset
+
+ and 
+\begin_inset Formula $p_{\perp}^{2}=E^{2}(1-y^{2})+O(kE)$
+\end_inset
+
+ for 
+\begin_inset Formula $E\gg k,m$
+\end_inset
+
+.
+ Substituting into
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:tidal_vertex"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ yields 
+\begin_inset Formula $\mathcal{V}_{11}/s=E^{2}y^{2}$
+\end_inset
+
+, 
+\begin_inset Formula $\mathcal{V}_{22}/s=0$
+\end_inset
+
+, 
+\begin_inset Formula $\mathcal{V}_{33}/s=E^{2}(1-y^{2})$
+\end_inset
+
+, and 
+\begin_inset Formula $\mathcal{V}_{13}^{2}/s^{2}=E^{4}y^{2}(1-y^{2})$
+\end_inset
+
+ at leading order in 
+\begin_inset Formula $E/k$
+\end_inset
+
+, regardless of 
+\begin_inset Formula $\xi$
+\end_inset
+
+ or 
+\begin_inset Formula $m$
+\end_inset
+
+.
+ Hence 
+\begin_inset Formula $\mathrm{Tr}(\mathcal{V}/s)=E^{2}$
+\end_inset
+
+ and 
+\begin_inset Formula $\mathrm{Tr}((\mathcal{V}/s)^{2})=E^{4}$
+\end_inset
+
+ identically for all 
+\begin_inset Formula $y\in[0,1)$
+\end_inset
+
+, giving 
+\begin_inset Formula $I_{\parallel}=E^{4}/5$
+\end_inset
+
+ and 
+\begin_inset Formula $I_{\perp}=E^{4}/15$
+\end_inset
+
+ (
+\begin_inset Formula $I_{\parallel}/I_{\perp}=3$
+\end_inset
+
+).
+ At 
+\begin_inset Formula $\omega=0$
+\end_inset
+
+ specifically, 
+\begin_inset Formula $\mathcal{E}_{ij}(0,\mathbf{k})=-\frac{\kappa}{4}\hat{k}_{i}\hat{k}_{j}(T_{00}+T_{aa})(0,\mathbf{k})$
+\end_inset
+
+ collapses to a rank-1 Newtonian/Tolman projection whose exact Landau vertex
+ is 
+\begin_inset Formula $V_{00}^{(\xi)}(p,-q)+\delta^{ab}V_{ab}^{(\xi)}(p,-q)=-4E^{2}+2m^{2}+2\xi k^{2}\neq0$
+\end_inset
+
+ for all 
+\begin_inset Formula $(m,\xi)$
+\end_inset
+
+.
+ Finally, integrating 
+\begin_inset Formula $M_{\mathrm{Landau}}\simeq4n_{B}(E)[1+n_{B}(E)]$
+\end_inset
+
+ over 
+\begin_inset Formula $E\in(0,\infty)$
+\end_inset
+
+ gives 
+\begin_inset Formula $\frac{16\pi^{4}}{15}T_{\mathrm{th}}^{5}$
+\end_inset
+
+, while the Gaussian 
+\begin_inset Formula $(k,\omega)$
+\end_inset
+
+ integral 
+\begin_inset Formula $\int_{0}^{\infty}\dd k\,k\ee^{-\sigma^{2}k^{2}}\int_{0}^{k}\dd\omega\,\ee^{-T^{2}\omega^{2}}=\frac{\sqrt{\pi}}{4\sigma^{2}\sqrt{\sigma^{2}+T^{2}}}$
+\end_inset
+
+ reproduces
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:thermal_T5"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ directly.
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement !t
+wide true
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+centering
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Graphics
+	filename fig3_thermal_landau.pdf
+	width 100text%
+
+\end_inset
+
+ 
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+(a) Thermal restoration of the universal 
+\begin_inset Formula $3:1$
+\end_inset
+
+ directional anisotropy ratio 
+\begin_inset Formula $\sigma_{\parallel}^{2}/\sigma_{\perp}^{2}$
+\end_inset
+
+ as a function of 
+\begin_inset Formula $T_{\mathrm{th}}\sigma$
+\end_inset
+
+ for a massless scalar field (
+\begin_inset Formula $m=0$
+\end_inset
+
+): conformal coupling (
+\begin_inset Formula $\xi=1/6$
+\end_inset
+
+) transitions smoothly from its vacuum value (
+\begin_inset Formula $1.379$
+\end_inset
+
+ at 
+\begin_inset Formula $\tau=1$
+\end_inset
+
+, 
+\begin_inset Formula $1.427$
+\end_inset
+
+ at 
+\begin_inset Formula $\tau=4$
+\end_inset
+
+) onto the universal Landau plateau 
+\begin_inset Formula $\sigma_{\parallel}^{2}/\sigma_{\perp}^{2}=3$
+\end_inset
+
+.
+ (b) Variance enhancement 
+\begin_inset Formula $\sigma_{\perp}^{2}(T_{\mathrm{th}})/\sigma_{\perp}^{2}(0)$
+\end_inset
+
+ at 
+\begin_inset Formula $\xi=1/6,\tau=1$
+\end_inset
+
+, matching the exact closed-form fifth-power law
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:thermal_T5"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ 
+\begin_inset Formula $\propto(T_{\mathrm{th}}\sigma)^{5}$
+\end_inset
+
+.
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:thermal_landau"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Figure
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:thermal_landau"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ and Table
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:thermal_bench"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ (Appendix
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "app:benchmarks"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+) verify Theorem
+\begin_inset space ~
+\end_inset
+
+2 by direct 3D quadrature over 
+\begin_inset Formula $(k,\omega,E)$
+\end_inset
+
+: at 
+\begin_inset Formula $\xi=1/6,m=0,\tau=1$
+\end_inset
+
+, the Landau channel accounts for 
+\begin_inset Formula $99.85\%$
+\end_inset
+
+ of the variance by 
+\begin_inset Formula $T_{\mathrm{th}}\sigma=1$
+\end_inset
+
+ and drives 
+\begin_inset Formula $\sigma_{\parallel}^{2}/\sigma_{\perp}^{2}$
+\end_inset
+
+ from 
+\begin_inset Formula $1.379$
+\end_inset
+
+ to 
+\begin_inset Formula $3.0001$
+\end_inset
+
+ at 
+\begin_inset Formula $T_{\mathrm{th}}\sigma=10$
+\end_inset
+
+, matching
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:thermal_T5"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ to better than 
+\begin_inset Formula $0.005\%$
+\end_inset
+
+ across 
+\begin_inset Formula $\tau\in[0.5,4.0]$
+\end_inset
+
+.
+ Testing the strictly causal power-law filter
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:causal_filter"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ confirms that both 
+\begin_inset Formula $\sigma_{\parallel}^{2}/\sigma_{\perp}^{2}\to3.0000$
+\end_inset
+
+ and the exact 
+\begin_inset Formula $T_{\mathrm{th}}^{5}$
+\end_inset
+
+ scaling persist without Gaussian smearing.
+\end_layout
+
+\begin_layout Subsection
+Thermal Active Gravitons, 
+\begin_inset Formula $\lambda\phi^{4}$
+\end_inset
+
+ Thermal-Mass Dressing, and Window Independence
+\end_layout
+
+\begin_layout Standard
+Two natural questions arise for realistic thermal plasmas: (i) how passive
+ thermal Landau noise compares against 
+\emph on
+thermalized
+\emph default
+ active gravitons at the same temperature 
+\begin_inset Formula $T_{\mathrm{th}}$
+\end_inset
+
+, and (ii) whether weak perturbative self-interactions modify the universal
+ 
+\begin_inset Formula $3:1$
+\end_inset
+
+ attractor.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Thermal Active Gravitons.
+
+\emph default
+ Quantized free gravitons in thermal equilibrium at temperature 
+\begin_inset Formula $T_{\mathrm{th}}$
+\end_inset
+
+ acquire the symmetrized Bose–Einstein factor 
+\begin_inset Formula $\coth(k/(2T_{\mathrm{th}}))=1+2n_{B}(k/T_{\mathrm{th}})$
+\end_inset
+
+ on the light cone 
+\begin_inset Formula $\omega=k$
+\end_inset
+
+: 
+\begin_inset Formula 
+\begin{equation}
+\sigma_{\parallel,\mathrm{act}}^{2}(T_{\mathrm{th}})=\frac{4}{3}\sigma_{\perp,\mathrm{act}}^{2}(T_{\mathrm{th}})=\frac{8GL^{2}T^{4}}{15\pi}\!\int_{0}^{\infty}\!\!\dd k\,k^{5}\coth\!\left(\frac{k}{2T_{\mathrm{th}}}\right)\ee^{-k^{2}(\sigma^{2}+T^{2})}.
+\end{equation}
+
+\end_inset
+
+Because active gravitons are strictly traceless, their anisotropy ratio
+ remains locked at 
+\begin_inset Formula $4/3$
+\end_inset
+
+ for all 
+\begin_inset Formula $T_{\mathrm{th}}\ge0$
+\end_inset
+
+ and any positive detector window (
+\family typewriter
+thermal_active_graviton_exact_four_thirds
+\family default
+).
+ In the high-temperature regime (
+\begin_inset Formula $T_{\mathrm{th}}\sigma\gg1$
+\end_inset
+
+), the detector UV cutoff restricts 
+\begin_inset Formula $k\lesssim\sigma^{-1}\ll T_{\mathrm{th}}$
+\end_inset
+
+, so 
+\begin_inset Formula $\coth(k/(2T_{\mathrm{th}}))\simeq2T_{\mathrm{th}}/k$
+\end_inset
+
+ yields a purely 
+\emph on
+linear
+\emph default
+ thermal scaling: 
+\begin_inset Formula 
+\begin{equation}
+\sigma_{\parallel,\mathrm{act,th}}^{2}=\frac{4}{3}\sigma_{\perp,\mathrm{act,th}}^{2}\simeq\frac{2GL^{2}T^{4}T_{\mathrm{th}}}{5\sqrt{\pi}(\sigma^{2}+T^{2})^{5/2}}.
+\end{equation}
+
+\end_inset
+
+By contrast, passive Landau scattering allows energetic thermal quanta (
+\begin_inset Formula $E\sim T_{\mathrm{th}}\gg\sigma^{-1}$
+\end_inset
+
+) to exchange soft momentum 
+\begin_inset Formula $k\sim\sigma^{-1}$
+\end_inset
+
+, scaling as 
+\begin_inset Formula $NG^{2}T_{\mathrm{th}}^{5}$
+\end_inset
+
+.
+ Thus 
+\begin_inset Formula $N$
+\end_inset
+
+ thermal scalar species overtake even thermal active gravitons at 
+\begin_inset Formula $\sigma_{\parallel,\mathrm{pass,th}}^{2}/\sigma_{\parallel,\mathrm{act,th}}^{2}=\frac{8\pi^{3}}{15}NGT_{\mathrm{th}}^{4}(\sigma^{2}+T^{2})^{2}/\sigma^{2}>1$
+\end_inset
+
+, i.e., 
+\begin_inset Formula 
+\begin{equation}
+T_{\mathrm{th}}>0.3506\,N^{-1/4}M_{\mathrm{P}}^{1/2}\sigma^{-1/2}\qquad(\tau=1),
+\end{equation}
+
+\end_inset
+
+accompanied by a sharp directional flip from 
+\begin_inset Formula $4/3$
+\end_inset
+
+ to 
+\begin_inset Formula $3$
+\end_inset
+
+ [Fig.
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:thermal_active_dressing"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+(a)], where the detector 
+\begin_inset Formula $T^{4}$
+\end_inset
+
+ (or physical 
+\begin_inset Formula $\Omega_{0}^{-4}$
+\end_inset
+
+) normalization cancels identically and 
+\begin_inset Formula $M_{\mathrm{P}}=G^{-1/2}$
+\end_inset
+
+ is the unreduced Planck mass.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+\begin_inset Formula $\lambda\phi^{4}$
+\end_inset
+
+ Thermal-Mass Dressing and Window Independence.
+
+\emph default
+ To test robustness against weak interactions, we dress the quasiparticle
+ dispersion with the one-loop 
+\begin_inset Formula $\lambda\phi^{4}$
+\end_inset
+
+ thermal mass 
+\begin_inset Formula $m_{\mathrm{eff}}^{2}(T_{\mathrm{th}})=m_{0}^{2}+\frac{\lambda}{24}T_{\mathrm{th}}^{2}$
+\end_inset
+
+ inside our exact massive Landau 3D quadrature (with exact kinematic threshold
+ 
+\begin_inset Formula $E_{\min}(k,y;m_{\mathrm{eff}})=\frac{ky}{2}+\sqrt{k^{2}/4+m_{\mathrm{eff}}^{2}/(1-y^{2})}$
+\end_inset
+
+).
+ At 
+\begin_inset Formula $T_{\mathrm{th}}\sigma=20,\;\tau=1$
+\end_inset
+
+, the amplitude suppression factor 
+\begin_inset Formula $f_{\mathrm{th}}(\lambda)=\sigma_{\perp}^{2}(\lambda)/\sigma_{\perp}^{2}(0)$
+\end_inset
+
+ and anisotropy ratio remain remarkably stable for both 
+\begin_inset Formula $\xi=0$
+\end_inset
+
+ and 
+\begin_inset Formula $\xi=1/6$
+\end_inset
+
+: 
+\begin_inset Formula $f_{\mathrm{th}}=0.9983$
+\end_inset
+
+, ratio 
+\begin_inset Formula $=3.0019$
+\end_inset
+
+ (
+\begin_inset Formula $\lambda=0.1$
+\end_inset
+
+); 
+\begin_inset Formula $f_{\mathrm{th}}=0.9927$
+\end_inset
+
+, ratio 
+\begin_inset Formula $=3.0073$
+\end_inset
+
+ (
+\begin_inset Formula $\lambda=0.5$
+\end_inset
+
+); and 
+\begin_inset Formula $f_{\mathrm{th}}=0.9866$
+\end_inset
+
+, ratio 
+\begin_inset Formula $=3.0125$
+\end_inset
+
+ (
+\begin_inset Formula $\lambda=1.0$
+\end_inset
+
+) [Fig.
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:thermal_active_dressing"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+(b)].
+ As formally proved in Lean
+\begin_inset space ~
+\end_inset
+
+4 (
+\family typewriter
+thermal_mass_isotropic_trace_invariance_perp
+\family default
+), adding a small isotropic thermal-mass trace leaves 
+\begin_inset Formula $I_{\perp}$
+\end_inset
+
+ invariant while nudging 
+\begin_inset Formula $I_{\parallel}$
+\end_inset
+
+ slightly upward, explaining the gentle 
+\begin_inset Formula $+0.4\%$
+\end_inset
+
+ drift above 
+\begin_inset Formula $3$
+\end_inset
+
+ at 
+\begin_inset Formula $\lambda=1$
+\end_inset
+
+.
+ This resummed-propagator check neglects two-loop vertex corrections (strictly
+ controlled for weak coupling 
+\begin_inset Formula $\lambda\lesssim0.5$
+\end_inset
+
+) and applies in the kinetic regime 
+\begin_inset Formula $\omega,k\gg\Gamma_{\mathrm{th}}\sim\lambda^{2}T_{\mathrm{th}}$
+\end_inset
+
+ above hydrodynamics.
+ Finally, 
+\family typewriter
+thermal_landau_window_independence
+\family default
+ verifies in Lean
+\begin_inset space ~
+\end_inset
+
+4 that the rank-1 
+\begin_inset Formula $3:1$
+\end_inset
+
+ attractor holds for any positive temporal switching profile 
+\begin_inset Formula $r_{T}(t)$
+\end_inset
+
+ (bringing the total algebraic formal verification suite for this paper
+ to 23 machine-checked Lean
+\begin_inset space ~
+\end_inset
+
+4 theorems (over exact integers/rationals, complementing our numerical quadratur
+es) across 
+\family typewriter
+VerifyPaper.lean
+\family default
+, 
+\family typewriter
+VerifyPart2Thermal.lean
+\family default
+, and 
+\family typewriter
+VerifyPart3Upgrades.lean
+\family default
+ with zero 
+\family typewriter
+sorry
+\family default
+s).
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement !htbp
+wide true
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+centering
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Graphics
+	filename fig4_thermal_active_and_dressing.pdf
+	width 92text%
+
+\end_inset
+
+ 
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+(a) Crossover temperature 
+\begin_inset Formula $T_{\mathrm{th}}\sigma$
+\end_inset
+
+ vs.
+\begin_inset space \space{}
+\end_inset
+
+number of thermal scalar species 
+\begin_inset Formula $N$
+\end_inset
+
+ at 
+\begin_inset Formula $\tau=1$
+\end_inset
+
+ where passive thermal Landau noise (anisotropy 
+\begin_inset Formula $3$
+\end_inset
+
+) overtakes thermalized active gravitons (anisotropy 
+\begin_inset Formula $4/3$
+\end_inset
+
+).
+ (b) Robustness of the 
+\begin_inset Formula $3:1$
+\end_inset
+
+ thermal anisotropy ratio (left axis) and amplitude factor 
+\begin_inset Formula $f_{\mathrm{th}}(\lambda)$
+\end_inset
+
+ (right axis) under one-loop 
+\begin_inset Formula $\lambda\phi^{4}$
+\end_inset
+
+ thermal-mass dressing at 
+\begin_inset Formula $T_{\mathrm{th}}\sigma=20,\;\tau=1$
+\end_inset
+
+.
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:thermal_active_dressing"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Correspondence with Stochastic Gravity on 
+\begin_inset Formula $(+,-,-,-)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+With 
+\begin_inset Formula $S_{\mathrm{EH}}[g]=-\frac{1}{16\pi G}\int\dd^{4}x\sqrt{-g}\,R$
+\end_inset
+
+ and 
+\begin_inset Formula $T^{ab}=-\frac{2}{\sqrt{-g}}\frac{\delta S_{m}}{\delta g_{ab}}$
+\end_inset
+
+, the variational equation 
+\begin_inset Formula $\delta(S_{\mathrm{EH}}+S_{m})/\delta g_{ab}=0$
+\end_inset
+
+ yields 
+\begin_inset Formula $G^{ab}=+8\pi GT^{ab}$
+\end_inset
+
+, consistent with 
+\begin_inset Formula $\Box\bar{h}_{\mu\nu}=-16\pi GT_{\mu\nu}$
+\end_inset
+
+.
+ Defining 
+\begin_inset Formula $\hat{t}^{ab}\equiv\hat{T}^{(\xi)ab}-\langle\hat{T}^{(\xi)ab}\rangle$
+\end_inset
+
+ and closed-time-path (CTP) metric copies 
+\begin_inset Formula $[h_{ab}]\equiv h_{ab}^{+}-h_{ab}^{-}$
+\end_inset
+
+, 
+\begin_inset Formula $\{h_{ab}\}\equiv h_{ab}^{+}+h_{ab}^{-}$
+\end_inset
+
+, the quadratic cumulant expansion of 
+\begin_inset Formula $\ee^{\ii S_{\mathrm{IF}}[h^{\pm}]}=\langle\widetilde{T}\ee^{-\ii S_{m}^{-}}T\ee^{+\ii S_{m}^{+}}\rangle$
+\end_inset
+
+ on Minkowski spacetime yields 
+\begin_inset Formula 
+\begin{align}
+S_{\mathrm{IF}}[h^{\pm}] & =-\frac{1}{8}\int\dd^{4}x\,\dd^{4}y\,[h_{ab}(x)]\big(H_{\mathrm{ren}}^{abcd}+K^{abcd}\big)(x,y)\{h_{cd}(y)\}\nonumber \\
+ & \quad+\frac{\ii}{8}\int\dd^{4}x\,\dd^{4}y\,[h_{ab}(x)]N^{abcd}(x,y)[h_{cd}(y)]+O(h^{3}),\label{eq:S_IF}
+\end{align}
+
+\end_inset
+
+where 
+\begin_inset Formula $N^{abcd}(x,y)=\frac{1}{2}\langle\{\hat{t}^{ab}(x),\hat{t}^{cd}(y)\}\rangle\in\mathcal{S}'(\mathbb{R}^{4})$
+\end_inset
+
+ is the finite noise kernel, 
+\begin_inset Formula $K^{abcd}$
+\end_inset
+
+ is the local second-variation contact term, and 
+\begin_inset Formula $H_{\mathrm{ren}}^{abcd}(x,y)$
+\end_inset
+
+ is the renormalized causal response kernel coinciding with 
+\begin_inset Formula $-\ii\theta(x^{0}-y^{0})C^{abcd}(x-y)$
+\end_inset
+
+ for 
+\begin_inset Formula $x\neq y$
+\end_inset
+
+.
+ Crucially, while the antisymmetric dissipative part 
+\begin_inset Formula $H_{A}=-\frac{\ii}{2}C$
+\end_inset
+
+ is distributionally finite across 
+\begin_inset Formula $x=y$
+\end_inset
+
+, multiplying 
+\begin_inset Formula $\theta(x^{0}-y^{0})$
+\end_inset
+
+ by 
+\begin_inset Formula $C(x-y)$
+\end_inset
+
+ requires Epstein–Glaser causal extension
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "EpsteinGlaser1973"
+literal "false"
+
+\end_inset
+
+ at the diagonal 
+\begin_inset Formula $x=y$
+\end_inset
+
+, whose finite ambiguity is absorbed into local geometric counterterms 
+\begin_inset Formula $S_{\mathrm{ct}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+By positivity 
+\begin_inset Formula $N(f,f)=\langle\hat{t}(f)^{2}\rangle\ge0$
+\end_inset
+
+, introducing a zero-mean Gaussian stochastic tensor 
+\begin_inset Formula $\xi^{ab}(x)$
+\end_inset
+
+ with covariance 
+\begin_inset Formula $\mathbb{E}[\xi^{ab}(x)\xi^{cd}(y)]=N^{abcd}(x,y)$
+\end_inset
+
+ via the Hubbard–Stratonovich identity 
+\begin_inset Formula $\exp(-\frac{1}{8}\int[h]N[h])=\int\mathcal{D}\xi\,P[\xi]\exp(-\frac{\ii}{2}\int\xi[h])$
+\end_inset
+
+, and varying 
+\begin_inset Formula $\delta S_{\mathrm{eff}}^{\mathrm{st}}/\delta h_{ab}^{+}|_{h^{+}=h^{-}=h}=0$
+\end_inset
+
+ yields the Einstein–Langevin equation: 
+\begin_inset Formula 
+\begin{align}
+ & G^{(1)ab}[h]+16\pi G\,\mathcal{L}_{\mathrm{ct}}^{ab,cd}h_{cd}\nonumber \\
+ & \qquad-4\pi G\int\dd^{4}y\,(H_{\mathrm{ren}}^{abcd}+K^{abcd})(x,y)h_{cd}(y)=8\pi G\,\xi^{ab}(x).\label{eq:EL_eq}
+\end{align}
+
+\end_inset
+
+As an independent sign check, Kubo linear response for 
+\begin_inset Formula $H_{\mathrm{int}}=+\frac{1}{2}\int\dd^{3}x\,h_{cd}\hat{T}^{cd}$
+\end_inset
+
+ yields 
+\begin_inset Formula $\delta\langle\hat{T}^{ab}(x)\rangle=+\frac{1}{2}\int\dd^{4}y\,H_{\mathrm{ren}}^{abcd}(x,y)h_{cd}(y)+\mathrm{local}$
+\end_inset
+
+, reproducing the 
+\begin_inset Formula $-4\pi G$
+\end_inset
+
+ term on the left-hand side of
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:EL_eq"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ verbatim.
+\end_layout
+
+\begin_layout Standard
+Within our effective-field-theory validity domain 
+\begin_inset Formula $\sigma,T\gg\ell_{\mathrm{P}}\sqrt{N}$
+\end_inset
+
+, retaining the one-loop backreaction kernel 
+\begin_inset Formula $H_{\mathrm{ren}}$
+\end_inset
+
+ and counterterms 
+\begin_inset Formula $\mathcal{L}_{\mathrm{ct}}$
+\end_inset
+
+ inside the inverted propagator modifies the induced two-point variance
+ only at order 
+\begin_inset Formula $O(G^{3})$
+\end_inset
+
+ (suppressed by 
+\begin_inset Formula $N\ell_{\mathrm{P}}^{2}/\sigma^{2}\ll1$
+\end_inset
+
+); indeed, naive resummation of 
+\begin_inset Formula $H_{\mathrm{ren}}$
+\end_inset
+
+ in 
+\begin_inset Formula $G_{\mathrm{ret}}$
+\end_inset
+
+ is well known in stochastic gravity to introduce unphysical Planck-scale
+ runaway poles outside the perturbative EFT regime
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "HuRouraVerdaguer2004,HuVerdaguer2008"
+literal "false"
+
+\end_inset
+
+.
+ At leading 
+\begin_inset Formula $O(G^{2})$
+\end_inset
+
+ order (bare 
+\begin_inset Formula $G_{\mathrm{ret}}$
+\end_inset
+
+), the stochastic solution 
+\begin_inset Formula $\bar{h}^{\mathrm{st}}=-\kappa G_{\mathrm{ret}}*\xi$
+\end_inset
+
+ matches the symmetric operator two-point function identically: 
+\begin_inset Formula 
+\begin{equation}
+\mathbb{E}\!\left[\bar{h}_{\mu\nu}^{\mathrm{st}}(x)\bar{h}_{\rho\sigma}^{\mathrm{st}}(y)\right]=\frac{1}{2}\left\langle \left\{ \hat{\bar{h}}_{\mu\nu}^{\mathrm{ind}}(x),\,\hat{\bar{h}}_{\rho\sigma}^{\mathrm{ind}}(y)\right\} \right\rangle \implies\Sigma_{\mathrm{st}}^{ik}=\Sigma_{\mathrm{op}}^{ik},\label{eq:st_op_match}
+\end{equation}
+
+\end_inset
+
+while the operator formalism additionally retains the non-vanishing commutator
+ and connected higher-order cumulants.
+\end_layout
+
+\begin_layout Section
+Order-of-Magnitude Estimates, Thermal Enhancement, and Outlook
+\end_layout
+
+\begin_layout Standard
+For comparable spatial and temporal scales 
+\begin_inset Formula $\sigma\sim T$
+\end_inset
+
+ at 
+\begin_inset Formula $m\to0^{+}$
+\end_inset
+
+ and 
+\begin_inset Formula $\xi=0$
+\end_inset
+
+, Eq.
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:massless_closed"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ yields a relative RMS tidal displacement 
+\begin_inset Formula 
+\begin{equation}
+\frac{\Delta\xi_{\perp}}{L}\simeq1.7\times10^{-2}\left(\frac{\ell_{\mathrm{P}}}{\sigma}\right)^{2},\qquad\frac{\Delta\xi_{\parallel}}{L}=\sqrt{3}\,\frac{\Delta\xi_{\perp}}{L}.\label{eq:order_of_mag}
+\end{equation}
+
+\end_inset
+
+At macroscopic laboratory scales (
+\begin_inset Formula $\sigma\sim1\,\mathrm{mm}$
+\end_inset
+
+), 
+\begin_inset Formula $\Delta\xi/L\sim10^{-66}$
+\end_inset
+
+, confirming that single-field vacuum passive fluctuations lie far below
+ direct detection thresholds.
+\end_layout
+
+\begin_layout Standard
+In a thermal bath at 
+\begin_inset Formula $T_{\mathrm{th}}\gg\sigma^{-1},T^{-1},m$
+\end_inset
+
+, Eq.
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:thermal_T5"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ shows that the Landau-scattering channel enhances the passive tidal variance
+ by 
+\begin_inset Formula $\sim(T_{\mathrm{th}}\sigma)^{5}$
+\end_inset
+
+ (for 
+\begin_inset Formula $T\sim\sigma$
+\end_inset
+
+) rather than the naive dimensional estimate 
+\begin_inset Formula $(T_{\mathrm{th}}\sigma)^{4}$
+\end_inset
+
+, giving 
+\begin_inset Formula $\Delta\xi_{\perp,\mathrm{th}}/L\simeq0.40\,\ell_{\mathrm{P}}^{2}\sqrt{T_{\mathrm{th}}^{5}\sigma}$
+\end_inset
+
+ with 
+\begin_inset Formula $\Delta\xi_{\parallel}/\Delta\xi_{\perp}=\sqrt{3}$
+\end_inset
+
+ universally for all 
+\begin_inset Formula $(m,\xi)$
+\end_inset
+
+.
+ Comparing this against active vacuum gravitons (
+\begin_inset Formula $\Delta\xi_{\mathrm{active}}/L\sim\ell_{\mathrm{P}}/\sigma$
+\end_inset
+
+) reveals that passive thermal fluctuations overtake active vacuum gravitons
+ whenever 
+\begin_inset Formula 
+\begin{equation}
+T_{\mathrm{th}}\gtrsim M_{\mathrm{P}}^{2/5}\,\sigma^{-3/5}=\sqrt{\frac{M_{\mathrm{P}}}{\sigma}}\left(\frac{\ell_{\mathrm{P}}}{\sigma}\right)^{\!1/10},\label{eq:thermal_crossover}
+\end{equation}
+
+\end_inset
+
+significantly below the naive 
+\begin_inset Formula $T_{\mathrm{th}}^{4}$
+\end_inset
+
+ crossover 
+\begin_inset Formula $\sqrt{M_{\mathrm{P}}/\sigma}$
+\end_inset
+
+ for 
+\begin_inset Formula $\sigma\gg\ell_{\mathrm{P}}$
+\end_inset
+
+, while remaining inside the perturbative EFT domain 
+\begin_inset Formula $T_{\mathrm{th}}\ll M_{\mathrm{P}}$
+\end_inset
+
+.
+ We emphasize that
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:thermal_crossover"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ compares passive thermal matter fluctuations specifically against 
+\emph on
+vacuum
+\emph default
+ free gravitons; if the graviton sector is itself thermalized at 
+\begin_inset Formula $T_{\mathrm{th}}$
+\end_inset
+
+, active thermal gravitons contribute alongside the passive channel and
+ must be compared separately.
+\end_layout
+
+\begin_layout Standard
+Although single-field vacuum fluctuations lie far below laboratory sensitivity,
+ isolating the passive 
+\begin_inset Formula $O(G^{2})$
+\end_inset
+
+ tidal sector serves three concrete theoretical roles: (i) in primordial
+ plasmas or reheating environments with 
+\begin_inset Formula $N$
+\end_inset
+
+ relativistic matter species, the passive variance scales as 
+\begin_inset Formula $NT_{\mathrm{th}}^{5}$
+\end_inset
+
+ and can surpass vacuum graviton noise well below the Planck scale; (ii)
+ it establishes the exact spin-0/spin-2 vacuum and thermal baseline needed
+ to interpret geometric-noise spectra in interferometric and resonant-bar
+ analyses
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "FreidelOberfrank2026"
+literal "false"
+
+\end_inset
+
+; and (iii) it identifies coupling-dependent directional signatures (
+\begin_inset Formula $\xi\in\{0,1/3\}$
+\end_inset
+
+, 
+\begin_inset Formula $\xi=1/6$
+\end_inset
+
+, and 
+\begin_inset Formula $\xi=1/4$
+\end_inset
+
+) that have no counterpart in purely transverse-traceless free-graviton
+ noise.
+\end_layout
+
+\begin_layout Standard
+On a general globally hyperbolic curved spacetime 
+\begin_inset Formula $(\mathcal{M},\bar{g}_{\mu\nu})$
+\end_inset
+
+ in a Hadamard reference state 
+\begin_inset Formula $\omega$
+\end_inset
+
+
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Wald1994,Radzikowski1996,HollandsWald2001"
+literal "false"
+
+\end_inset
+
+, the stress-energy commutator preserves its bitensor bidistribution structure
+ 
+\begin_inset Formula $[T_{\mu\nu}(x),T_{\rho'\sigma'}(y)]=O_{\mu\nu\rho'\sigma'}(x,y)+C_{\mu\nu\rho'\sigma'}(x,y)\one$
+\end_inset
+
+ and is strictly invariant under local geometric renormalization ambiguities
+ 
+\begin_inset Formula $T_{\mu\nu}^{\mathrm{ren}}\to T_{\mu\nu}^{\mathrm{ren}}+Z_{\mu\nu}[\bar{g}]\one$
+\end_inset
+
+.
+ Extending the smeared relational tidal observable to non-stationary curved
+ backgrounds (such as de Sitter spacetime) requires evaluating non-local
+ retarded Green's function convolutions without stationary Fourier approximation
+s, which remains an important direction for future work.
+\end_layout
+
+\begin_layout Section*
+Acknowledgments
+\end_layout
+
+\begin_layout Standard
+[Acknowledgments and funding statements to be inserted by the author.]
+\end_layout
+
+\begin_layout Section*
+Data Availability
+\end_layout
+
+\begin_layout Standard
+All numerical verification tables, figures, and vectorized quadrature scripts
+ (SciPy/NumPy) reproducing Eqs.
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:int_perp2"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+–
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:int_para0"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+, 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:causal_filter"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+, 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:thermal_T5"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+, and the resonant detector sweep in Fig.
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:resonant_peak"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ (
+\family typewriter
+verify_resonant_detector.py
+\family default
+), together with supplementary Lean
+\begin_inset space ~
+\end_inset
+
+4 scripts (
+\family typewriter
+VerifyPaper.lean
+\family default
+ and 
+\family typewriter
+VerifyPart2Thermal.lean
+\family default
+) that formally verify the finite algebraic identities (rational coupling
+ conditions for Theorem
+\begin_inset space ~
+\end_inset
+
+1, tidal tensor contractions, polynomial reductions, vertex conservation,
+ and the static Tolman vertex), are archived at [insert Zenodo/GitHub repository
+ DOI before submission]; all distributional and asymptotic analytic proofs
+ are established in the main text.
+\end_layout
+
+\begin_layout Section*
+AI Use Disclosure
+\end_layout
+
+\begin_layout Standard
+[Insert disclosure statement following APS Journals' 
+\emph on
+Appropriate Use of AI Tools
+\emph default
+ policy, specifying any AI tools used for literature synthesis, code verificatio
+n, or manuscript editing and confirming full author verification of all
+ derivations and numerical results.]
+\end_layout
+
+\begin_layout Standard
+\start_of_appendix
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+%dummy comment inserted by tex2lyx to ensure that this paragraph is not
+ empty
+\end_layout
+
+\end_inset
+
+
+\begin_inset FormulaMacro
+\newcommand{\thesection}{\Alph{section}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Nine-Commutator Verification of Eqs.
+\begin_inset space \space{}
+\end_inset
+
+(7)–(8)
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "app:nine_comm"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Writing 
+\begin_inset Formula $T_{\mu\nu}^{(0)}=A_{\mu\nu}-\frac{1}{2}\eta_{\mu\nu}B+\frac{1}{2}m^{2}\eta_{\mu\nu}D$
+\end_inset
+
+ with 
+\begin_inset Formula $A_{\mu\nu}=\normord{\partial_{\mu}\phi\,\partial_{\nu}\phi}$
+\end_inset
+
+, 
+\begin_inset Formula $B=\eta^{\alpha\beta}A_{\alpha\beta}$
+\end_inset
+
+, and 
+\begin_inset Formula $D=\normord{\phi^{2}}$
+\end_inset
+
+, the nine elementary commutators 
+\begin_inset Formula $[X,Y]=[X,Y]_{\mathrm{op}}+[X,Y]_{\one}$
+\end_inset
+
+ are: 
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+setlength{
+\backslash
+itemsep}{1pt}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+setlength{
+\backslash
+parskip}{0pt}
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $[A_{\mu\nu},A_{\rho\sigma}]_{\mathrm{op}}=-\ii(\Delta_{\mu\rho}K_{\nu\sigma}+\Delta_{\mu\sigma}K_{\nu\rho}+\Delta_{\nu\rho}K_{\mu\sigma}+\Delta_{\nu\sigma}K_{\mu\rho})$
+\end_inset
+
+, 
+\begin_inset Formula $[A_{\mu\nu},A_{\rho\sigma}]_{\one}=[W_{\mu\rho}W_{\nu\sigma}+W_{\mu\sigma}W_{\nu\rho}-(z\to-z)]\one$
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $[A_{\mu\nu},B]_{\mathrm{op}}=-2\ii(\Delta_{\mu}{}^{\alpha}K_{\nu\alpha}+\Delta_{\nu}{}^{\alpha}K_{\mu\alpha})$
+\end_inset
+
+, 
+\begin_inset Formula $[B,A_{\rho\sigma}]_{\mathrm{op}}=-2\ii(\Delta_{\rho}{}^{\alpha}K_{\alpha\sigma}+\Delta_{\sigma}{}^{\alpha}K_{\alpha\rho})$
+\end_inset
+
+, 
+\begin_inset Formula $[A_{\mu\nu},B]_{\one}=2[W_{\mu}{}^{\alpha}W_{\nu\alpha}-(z\to-z)]\one$
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $[B,B]_{\mathrm{op}}=-4\ii\Delta^{\alpha\beta}K_{\alpha\beta}$
+\end_inset
+
+, 
+\begin_inset Formula $[B,B]_{\one}=2[W^{\alpha\beta}W_{\alpha\beta}-(z\to-z)]\one$
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $[A_{\mu\nu},D]_{\mathrm{op}}=+2\ii(\Delta_{\mu}F_{\nu}+\Delta_{\nu}F_{\mu})$
+\end_inset
+
+, 
+\begin_inset Formula $[D,A_{\rho\sigma}]_{\mathrm{op}}=-2\ii(\Delta_{\rho}H_{\sigma}+\Delta_{\sigma}H_{\rho})$
+\end_inset
+
+, 
+\begin_inset Formula $[A_{\mu\nu},D]_{\one}=2[W_{\mu}W_{\nu}-(z\to-z)]\one$
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $[B,D]_{\mathrm{op}}=+4\ii\Delta^{\alpha}F_{\alpha}$
+\end_inset
+
+, 
+\begin_inset Formula $[D,B]_{\mathrm{op}}=-4\ii\Delta^{\alpha}H_{\alpha}$
+\end_inset
+
+, 
+\begin_inset Formula $[B,D]_{\one}=[D,B]_{\one}=2[W^{\alpha}W_{\alpha}-(z\to-z)]\one$
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $[D,D]_{\mathrm{op}}=+4\ii\Delta D$
+\end_inset
+
+, 
+\begin_inset Formula $[D,D]_{\one}=2[W^{2}-(z\to-z)]\one$
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Standard
+Linearly combining these nine commutators reproduces Eqs.
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:O_expanded"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+–
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:Q_expanded"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ verbatim.
+\end_layout
+
+\begin_layout Section
+Independent Numerical Verification Benchmarks
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "app:benchmarks"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Tables
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:heavy"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+–
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:thermal_bench"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ benchmark direct numerical integration of Eqs.
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:int_perp2"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+–
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:int_para0"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ and
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:causal_filter"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ against all analytic asymptotes at 
+\begin_inset Formula $\xi=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement !t
+wide true
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+centering
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Regime 2 (heavy-mass 
+\begin_inset Formula $mT\gg1$
+\end_inset
+
+) exact-to-asymptotic ratios for Eqs.
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:heavy_0"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+–
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:heavy_ratio"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ at 
+\begin_inset Formula $\xi=0$
+\end_inset
+
+.
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "tab:heavy"
+
+\end_inset
+
+ 
+\size footnotesize
+
+\begin_inset Tabular
+<lyxtabular version="3" rows="4" columns="7">
+<features booktabs="true" tabularvalignment="middle">
+<column alignment="none" valignment="top" special="@{}c">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="none" valignment="top" special="c@{}">
+<row>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $(m,T,\sigma)$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+Ex./As.
+\begin_inset space \space{}
+\end_inset
+
+
+\begin_inset Formula $(\perp,2)$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+Ex./As.
+\begin_inset space \space{}
+\end_inset
+
+
+\begin_inset Formula $(\parallel,2)$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+Ex./As.
+\begin_inset space \space{}
+\end_inset
+
+
+\begin_inset Formula $(\perp,0)$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+Ex./As.
+\begin_inset space \space{}
+\end_inset
+
+
+\begin_inset Formula $(\parallel,0)$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $\sigma_{\parallel}^{2}/\sigma_{\perp}^{2}$
+\end_inset
+
+ (exact) 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+Eq.
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:heavy_ratio"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $(4.0,1.0,1.0)$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $0.958$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $0.958$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $0.950$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $1.018$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $4.099\times10^{3}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $3.855\times10^{3}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $(8.0,1.0,1.0)$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $0.989$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $0.989$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $0.987$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $1.004$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $6.265\times10^{4}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $6.168\times10^{4}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $(5.0,1.5,0.8)$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $0.989$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $0.989$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $0.983$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $1.007$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $4.478\times10^{4}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $4.396\times10^{4}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement !t
+wide true
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+centering
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Regime 3 (short-time 
+\begin_inset Formula $T\ll\sigma$
+\end_inset
+
+, 
+\begin_inset Formula $mT\lesssim1$
+\end_inset
+
+) exact-to-asymptotic ratios for Eq.
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:short_time"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ at 
+\begin_inset Formula $\xi=0$
+\end_inset
+
+.
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "tab:short_time"
+
+\end_inset
+
+ 
+\size footnotesize
+
+\begin_inset Tabular
+<lyxtabular version="3" rows="5" columns="6">
+<features booktabs="true" tabularvalignment="middle">
+<column alignment="none" valignment="top" special="@{}c">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="none" valignment="top" special="c@{}">
+<row>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $(m,T,\sigma)$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $mT$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $m\sigma$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+Ex./As.
+\begin_inset space \space{}
+\end_inset
+
+(
+\begin_inset Formula $\sigma_{\perp}^{2}$
+\end_inset
+
+) 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+Ex./As.
+\begin_inset space \space{}
+\end_inset
+
+(
+\begin_inset Formula $\sigma_{\parallel}^{2}$
+\end_inset
+
+) 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+Exact 
+\begin_inset Formula $\sigma_{\parallel}^{2}/\sigma_{\perp}^{2}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $(0.5,0.05,10.0)$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $0.025$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $5.0$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $0.99998$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $0.99998$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $3.008$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $(10.0,0.05,10.0)$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $0.500$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $100.0$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $0.99997$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $0.99998$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $7.465$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $(20.0,0.05,10.0)$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $1.000$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $200.0$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $0.99997$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $0.99997$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $33.670$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $(50.0,0.02,10.0)$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $1.000$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $500.0$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $0.99999$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $0.99999$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $33.670$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement !t
+wide true
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+centering
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Strictly causal power-law response Eq.
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:causal_filter"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ at 
+\begin_inset Formula $T=\sigma=1$
+\end_inset
+
+, 
+\begin_inset Formula $\xi=0$
+\end_inset
+
+ (units of 
+\begin_inset Formula $L^{2}G^{2}$
+\end_inset
+
+).
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "tab:causal"
+
+\end_inset
+
+ 
+\size footnotesize
+
+\begin_inset Tabular
+<lyxtabular version="3" rows="6" columns="7">
+<features booktabs="true" tabularvalignment="middle">
+<column alignment="none" valignment="top" special="@{}c">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="none" valignment="top" special="c@{}">
+<row>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $m$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $\sigma_{\perp,(2)}^{2}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $\sigma_{\perp,(0)}^{2}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $\sigma_{\parallel,(2)}^{2}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $\sigma_{\parallel,(0)}^{2}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $\sigma_{\parallel,(0)}^{2}/\sigma_{\parallel,(2)}^{2}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $\sigma_{\parallel}^{2}/\sigma_{\perp}^{2}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $0.0$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $3.700\times10^{-5}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $1.060\times10^{-6}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $5.075\times10^{-5}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $6.344\times10^{-5}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $1.25$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $3.000$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $2.0$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $6.172\times10^{-7}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $1.018\times10^{-9}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $8.231\times10^{-7}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $4.622\times10^{-6}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $5.62$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $8.807$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $4.0$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $8.615\times10^{-8}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $1.352\times10^{-11}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $1.149\times10^{-7}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $7.018\times10^{-7}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $6.11$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $9.478$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $8.0$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $1.110\times10^{-8}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $1.237\times10^{-13}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $1.479\times10^{-8}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $9.261\times10^{-8}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $6.26$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $9.679$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $16.0$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $1.398\times10^{-9}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $1.006\times10^{-15}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $1.863\times10^{-9}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $1.174\times10^{-8}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $6.30$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $9.732$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement !t
+wide true
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+centering
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Thermal Landau-channel benchmarks (
+\begin_inset Formula $m=0,\xi=1/6,\sigma=1$
+\end_inset
+
+, units of 
+\begin_inset Formula $L^{2}G^{2}$
+\end_inset
+
+): exact 3D quadrature vs.
+\begin_inset space \space{}
+\end_inset
+
+closed-form high-temperature law Eq.
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:thermal_T5"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ at 
+\begin_inset Formula $T_{\mathrm{th}}\sigma=20$
+\end_inset
+
+, plus causal filter Eq.
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:causal_filter"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ at 
+\begin_inset Formula $\tau=1$
+\end_inset
+
+.
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "tab:thermal_bench"
+
+\end_inset
+
+ 
+\size footnotesize
+
+\begin_inset Tabular
+<lyxtabular version="3" rows="7" columns="6">
+<features booktabs="true" tabularvalignment="middle">
+<column alignment="none" valignment="top" special="@{}l">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="none" valignment="top" special="c@{}">
+<row>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+Configuration 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $T_{\mathrm{th}}\sigma$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $\sigma_{\perp}^{2}$
+\end_inset
+
+ (exact 3D) 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+Eq.
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:thermal_T5"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+Exact / Analytic 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $\sigma_{\parallel}^{2}/\sigma_{\perp}^{2}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+Gaussian, 
+\begin_inset Formula $\tau=0.5$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $20.0$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $2.22538\times10^{5}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $2.22529\times10^{5}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $1.000041$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $3.000052$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+Gaussian, 
+\begin_inset Formula $\tau=1.0$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $20.0$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $2.81481\times10^{6}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $2.81480\times10^{6}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $1.000006$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $3.000033$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+Gaussian, 
+\begin_inset Formula $\tau=2.0$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $20.0$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $2.84829\times10^{7}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $2.84838\times10^{7}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $0.999971$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $3.000013$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+Gaussian, 
+\begin_inset Formula $\tau=4.0$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $20.0$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $2.47148\times10^{8}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $2.47160\times10^{8}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $0.999954$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $3.000004$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+Causal 
+\begin_inset Formula $C^{2}$
+\end_inset
+
+, 
+\begin_inset Formula $\tau=1.0$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $10.0$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $5.8974\times10^{4}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+— 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+— 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $3.000066$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+Causal 
+\begin_inset Formula $C^{2}$
+\end_inset
+
+, 
+\begin_inset Formula $\tau=1.0$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $20.0$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $1.8873\times10^{6}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+— 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+— 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset Formula $3.000017$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+\begin_inset Formula $L^{2}$
+\end_inset
+
+ Norm Bound for Smeared 
+\begin_inset Formula $O^{(\xi)}[F]$
+\end_inset
+
+ on 
+\begin_inset Formula $\mathcal{D}_{\mathrm{smooth}}$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "app:L2_bound"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Each term in 
+\begin_inset Formula $O_{\mu\nu\rho\sigma}^{(\xi)}(x,y)$
+\end_inset
+
+ is a linear combination of 
+\begin_inset Formula $\partial^{\gamma}\Delta(x-y)\normord{\partial^{\alpha}\phi(x)\partial^{\beta}\phi(y)}$
+\end_inset
+
+.
+ Smearing with 
+\begin_inset Formula $F\in\mathcal{S}(\mathbb{R}^{8})$
+\end_inset
+
+ and passing to momentum space gives a quadratic combination of creation/annihil
+ation operators 
+\begin_inset Formula $a^{\dagger}(\mathbf{p})a^{\dagger}(\mathbf{q})$
+\end_inset
+
+, 
+\begin_inset Formula $a^{\dagger}(\mathbf{p})a(\mathbf{q})$
+\end_inset
+
+, and 
+\begin_inset Formula $a(\mathbf{p})a(\mathbf{q})$
+\end_inset
+
+ weighted by integral kernels of the form 
+\begin_inset Formula 
+\begin{align}
+\mathcal{K}_{\pm,\pm}(\mathbf{p},\mathbf{q}) & =\frac{p^{\alpha}q^{\beta}}{\sqrt{4E_{\mathbf{p}}E_{\mathbf{q}}}}\int\frac{\dd^{3}\mathbf{k}}{(2\pi)^{3}2E_{\mathbf{k}}}\,k^{\gamma}\nonumber \\
+ & \quad\times\left[\widehat{F}(k\pm p,-k\pm q)-\widehat{F}(-k\pm p,k\pm q)\right],\label{eq:L2_kernel}
+\end{align}
+
+\end_inset
+
+where 
+\begin_inset Formula $k^{0}=E_{\mathbf{k}}$
+\end_inset
+
+, 
+\begin_inset Formula $p^{0}=E_{\mathbf{p}}$
+\end_inset
+
+, 
+\begin_inset Formula $q^{0}=E_{\mathbf{q}}$
+\end_inset
+
+.
+ Since 
+\begin_inset Formula $F\in\mathcal{S}(\mathbb{R}^{8})$
+\end_inset
+
+, 
+\begin_inset Formula $\widehat{F}(u,v)$
+\end_inset
+
+ decays faster than any inverse power of 
+\begin_inset Formula $|u^{0}|+|v^{0}|+|\mathbf{u}|+|\mathbf{v}|$
+\end_inset
+
+.
+ Setting 
+\begin_inset Formula $u=\pm k+\sigma_{1}p$
+\end_inset
+
+ and 
+\begin_inset Formula $v=\mp k+\sigma_{2}q$
+\end_inset
+
+ (
+\begin_inset Formula $\sigma_{1,2}=\pm1$
+\end_inset
+
+) satisfies 
+\begin_inset Formula $|u^{0}+v^{0}|+|u^{0}-v^{0}|\ge2\max(|k^{0}|,|\sigma_{1}E_{\mathbf{p}}+\sigma_{2}E_{\mathbf{q}}|)$
+\end_inset
+
+ and 
+\begin_inset Formula $|\mathbf{u}|+|\mathbf{v}|\ge|\sigma_{1}\mathbf{p}+\sigma_{2}\mathbf{q}|$
+\end_inset
+
+, while for the 
+\begin_inset Formula $a^{\dagger}a^{\dagger}$
+\end_inset
+
+ sector (
+\begin_inset Formula $\sigma_{1}=\sigma_{2}=+1$
+\end_inset
+
+) we additionally have 
+\begin_inset Formula $u^{0}+v^{0}=E_{\mathbf{p}}+E_{\mathbf{q}}\ge\frac{1}{2}(|\mathbf{p}|+|\mathbf{q}|)$
+\end_inset
+
+.
+ Hence 
+\begin_inset Formula $\mathcal{K}_{++}\in L^{2}(\mathbb{R}^{3}\times\mathbb{R}^{3})$
+\end_inset
+
+ and 
+\begin_inset Formula $\mathcal{K}_{+-},\mathcal{K}_{--}$
+\end_inset
+
+ map 
+\begin_inset Formula $\mathcal{S}(\mathbb{R}^{3})$
+\end_inset
+
+ boundedly into 
+\begin_inset Formula $L^{2}(\mathbb{R}^{3})$
+\end_inset
+
+.
+ By standard Fock-space number-operator bounds (
+\begin_inset Formula $\|a^{\sharp}(g)\Psi\|\le\|g\|_{L^{2}}\|(N+1)^{1/2}\Psi\|$
+\end_inset
+
+), 
+\begin_inset Formula $\|O^{(\xi)}[F]\Psi\|<\infty$
+\end_inset
+
+ for all 
+\begin_inset Formula $\Psi\in\mathcal{D}_{\mathrm{smooth}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+
+\size footnotesize
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+setlength{
+\backslash
+itemsep}{1.5pt}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Bibliography
+
+\size footnotesize
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "FordWu2003"
+literal "false"
+
+\end_inset
+
+ L.
+\begin_inset space ~
+\end_inset
+
+H.
+\begin_inset space ~
+\end_inset
+
+Ford and C.-H.
+\begin_inset space ~
+\end_inset
+
+Wu, Int.
+\begin_inset space \space{}
+\end_inset
+
+J.
+\begin_inset space \space{}
+\end_inset
+
+Theor.
+\begin_inset space \space{}
+\end_inset
+
+Phys.
+\begin_inset space \space{}
+\end_inset
+
+
+\series bold
+42
+\series default
+, 15 (2003), 
+\begin_inset CommandInset href
+LatexCommand href
+name "arXiv:gr-qc/0102063"
+target "https://arxiv.org/pdf/gr-qc/0102063"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size footnotesize
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "KuoFord1993"
+literal "false"
+
+\end_inset
+
+ C.-I.
+\begin_inset space ~
+\end_inset
+
+Kuo and L.
+\begin_inset space ~
+\end_inset
+
+H.
+\begin_inset space ~
+\end_inset
+
+Ford, Phys.
+\begin_inset space \space{}
+\end_inset
+
+Rev.
+\begin_inset space \space{}
+\end_inset
+
+D 
+\series bold
+47
+\series default
+, 4510 (1993).
+\end_layout
+
+\begin_layout Bibliography
+
+\size footnotesize
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "CalzettaHu1994"
+literal "false"
+
+\end_inset
+
+ E.
+\begin_inset space ~
+\end_inset
+
+Calzetta and B.
+\begin_inset space ~
+\end_inset
+
+L.
+\begin_inset space ~
+\end_inset
+
+Hu, Phys.
+\begin_inset space \space{}
+\end_inset
+
+Rev.
+\begin_inset space \space{}
+\end_inset
+
+D 
+\series bold
+49
+\series default
+, 6636 (1994).
+\end_layout
+
+\begin_layout Bibliography
+
+\size footnotesize
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "CamposVerdaguer1996"
+literal "false"
+
+\end_inset
+
+ A.
+\begin_inset space ~
+\end_inset
+
+Campos and E.
+\begin_inset space ~
+\end_inset
+
+Verdaguer, Phys.
+\begin_inset space \space{}
+\end_inset
+
+Rev.
+\begin_inset space \space{}
+\end_inset
+
+D 
+\series bold
+53
+\series default
+, 1927 (1996).
+\end_layout
+
+\begin_layout Bibliography
+
+\size footnotesize
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "MartinVerdaguer2000"
+literal "false"
+
+\end_inset
+
+ R.
+\begin_inset space ~
+\end_inset
+
+Martín and E.
+\begin_inset space ~
+\end_inset
+
+Verdaguer, Phys.
+\begin_inset space \space{}
+\end_inset
+
+Rev.
+\begin_inset space \space{}
+\end_inset
+
+D 
+\series bold
+61
+\series default
+, 124024 (2000).
+\end_layout
+
+\begin_layout Bibliography
+
+\size footnotesize
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "HuVerdaguer2008"
+literal "false"
+
+\end_inset
+
+ B.
+\begin_inset space ~
+\end_inset
+
+L.
+\begin_inset space ~
+\end_inset
+
+Hu and E.
+\begin_inset space ~
+\end_inset
+
+Verdaguer, Living Rev.
+\begin_inset space \space{}
+\end_inset
+
+Relativ.
+\begin_inset space \space{}
+\end_inset
+
+
+\series bold
+11
+\series default
+, 3 (2008), 
+\begin_inset CommandInset href
+LatexCommand href
+name "arXiv:0802.0658"
+target "https://arxiv.org/pdf/0802.0658"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size footnotesize
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "AfshordiNelson2016"
+literal "false"
+
+\end_inset
+
+ N.
+\begin_inset space ~
+\end_inset
+
+Afshordi and E.
+\begin_inset space ~
+\end_inset
+
+Nelson, Phys.
+\begin_inset space \space{}
+\end_inset
+
+Rev.
+\begin_inset space \space{}
+\end_inset
+
+D 
+\series bold
+93
+\series default
+, 083505 (2016), arXiv:1504.00012.
+\end_layout
+
+\begin_layout Bibliography
+
+\size footnotesize
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "BorgmanFord2004"
+literal "false"
+
+\end_inset
+
+ J.
+\begin_inset space ~
+\end_inset
+
+Borgman and L.
+\begin_inset space ~
+\end_inset
+
+H.
+\begin_inset space ~
+\end_inset
+
+Ford, Phys.
+\begin_inset space \space{}
+\end_inset
+
+Rev.
+\begin_inset space \space{}
+\end_inset
+
+D 
+\series bold
+70
+\series default
+, 064032 (2004).
+\end_layout
+
+\begin_layout Bibliography
+
+\size footnotesize
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "WuFord1999"
+literal "false"
+
+\end_inset
+
+ C.-H.
+\begin_inset space ~
+\end_inset
+
+Wu and L.
+\begin_inset space ~
+\end_inset
+
+H.
+\begin_inset space ~
+\end_inset
+
+Ford, Phys.
+\begin_inset space \space{}
+\end_inset
+
+Rev.
+\begin_inset space \space{}
+\end_inset
+
+D 
+\series bold
+60
+\series default
+, 104013 (1999).
+\end_layout
+
+\begin_layout Bibliography
+
+\size footnotesize
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "Radzikowski1996"
+literal "false"
+
+\end_inset
+
+ M.
+\begin_inset space ~
+\end_inset
+
+J.
+\begin_inset space ~
+\end_inset
+
+Radzikowski, Commun.
+\begin_inset space \space{}
+\end_inset
+
+Math.
+\begin_inset space \space{}
+\end_inset
+
+Phys.
+\begin_inset space \space{}
+\end_inset
+
+
+\series bold
+179
+\series default
+, 529 (1996).
+\end_layout
+
+\begin_layout Bibliography
+
+\size footnotesize
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "BFK1996"
+literal "false"
+
+\end_inset
+
+ R.
+\begin_inset space ~
+\end_inset
+
+Brunetti, K.
+\begin_inset space ~
+\end_inset
+
+Fredenhagen, and M.
+\begin_inset space ~
+\end_inset
+
+Köhler, Commun.
+\begin_inset space \space{}
+\end_inset
+
+Math.
+\begin_inset space \space{}
+\end_inset
+
+Phys.
+\begin_inset space \space{}
+\end_inset
+
+
+\series bold
+180
+\series default
+, 633 (1996).
+\end_layout
+
+\begin_layout Bibliography
+
+\size footnotesize
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "HollandsWald2001"
+literal "false"
+
+\end_inset
+
+ S.
+\begin_inset space ~
+\end_inset
+
+Hollands and R.
+\begin_inset space ~
+\end_inset
+
+M.
+\begin_inset space ~
+\end_inset
+
+Wald, Commun.
+\begin_inset space \space{}
+\end_inset
+
+Math.
+\begin_inset space \space{}
+\end_inset
+
+Phys.
+\begin_inset space \space{}
+\end_inset
+
+
+\series bold
+223
+\series default
+, 289 (2001).
+\end_layout
+
+\begin_layout Bibliography
+
+\size footnotesize
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "EpsteinGlaser1973"
+literal "false"
+
+\end_inset
+
+ H.
+\begin_inset space ~
+\end_inset
+
+Epstein and V.
+\begin_inset space ~
+\end_inset
+
+Glaser, Ann.
+\begin_inset space \space{}
+\end_inset
+
+Inst.
+\begin_inset space \space{}
+\end_inset
+
+Henri Poincaré A 
+\series bold
+19
+\series default
+, 211 (1973).
+\end_layout
+
+\begin_layout Bibliography
+
+\size footnotesize
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "Wald1994"
+literal "false"
+
+\end_inset
+
+ R.
+\begin_inset space ~
+\end_inset
+
+M.
+\begin_inset space ~
+\end_inset
+
+Wald, 
+\emph on
+Quantum Field Theory in Curved Spacetime and Black Hole Thermodynamics
+\emph default
+ (University of Chicago Press, Chicago, 1994).
+\end_layout
+
+\begin_layout Bibliography
+
+\size footnotesize
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "HuRouraVerdaguer2004"
+literal "false"
+
+\end_inset
+
+ B.
+\begin_inset space ~
+\end_inset
+
+L.
+\begin_inset space ~
+\end_inset
+
+Hu, A.
+\begin_inset space ~
+\end_inset
+
+Roura, and E.
+\begin_inset space ~
+\end_inset
+
+Verdaguer, Phys.
+\begin_inset space \space{}
+\end_inset
+
+Rev.
+\begin_inset space \space{}
+\end_inset
+
+D 
+\series bold
+70
+\series default
+, 044002 (2004), arXiv:gr-qc/0402029.
+\end_layout
+
+\begin_layout Bibliography
+
+\size footnotesize
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "HuVerdaguer2020"
+literal "false"
+
+\end_inset
+
+ B.-L.
+\begin_inset space ~
+\end_inset
+
+B.
+\begin_inset space ~
+\end_inset
+
+Hu and E.
+\begin_inset space ~
+\end_inset
+
+Verdaguer, 
+\emph on
+Semiclassical and Stochastic Gravity: Quantum Field Effects on Curved Spacetime
+\emph default
+ (Cambridge University Press, Cambridge, 2020).
+\end_layout
+
+\begin_layout Bibliography
+
+\size footnotesize
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "Frob2013"
+literal "false"
+
+\end_inset
+
+ M.
+\begin_inset space ~
+\end_inset
+
+B.
+\begin_inset space ~
+\end_inset
+
+Fröb, 
+\begin_inset CommandInset href
+LatexCommand href
+name "arXiv:1305.0217"
+target "https://arxiv.org/html/1305.0217v1"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size footnotesize
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "DragoPinamonti2014"
+literal "false"
+
+\end_inset
+
+ N.
+\begin_inset space ~
+\end_inset
+
+Drago and N.
+\begin_inset space ~
+\end_inset
+
+Pinamonti, J.
+\begin_inset space \space{}
+\end_inset
+
+Phys.
+\begin_inset space \space{}
+\end_inset
+
+A: Math.
+\begin_inset space \space{}
+\end_inset
+
+Theor.
+\begin_inset space \space{}
+\end_inset
+
+
+\series bold
+47
+\series default
+, 375202 (2014), 
+\begin_inset CommandInset href
+LatexCommand href
+name "arXiv:1402.4265"
+target "https://arxiv.org/abs/1402.4265"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size footnotesize
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "FrobRouraVerdaguer2014"
+literal "false"
+
+\end_inset
+
+ M.
+\begin_inset space ~
+\end_inset
+
+B.
+\begin_inset space ~
+\end_inset
+
+Fröb, A.
+\begin_inset space ~
+\end_inset
+
+Roura, and E.
+\begin_inset space ~
+\end_inset
+
+Verdaguer, JCAP 
+\series bold
+07
+\series default
+ (2014) 048, 
+\begin_inset CommandInset href
+LatexCommand href
+name "arXiv:1403.3335"
+target "https://arxiv.org/pdf/1403.3335"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size footnotesize
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "VieiraFordBezerra2018"
+literal "false"
+
+\end_inset
+
+ H.
+\begin_inset space ~
+\end_inset
+
+S.
+\begin_inset space ~
+\end_inset
+
+Vieira, L.
+\begin_inset space ~
+\end_inset
+
+H.
+\begin_inset space ~
+\end_inset
+
+Ford, and V.
+\begin_inset space ~
+\end_inset
+
+B.
+\begin_inset space ~
+\end_inset
+
+Bezerra, 
+\begin_inset CommandInset href
+LatexCommand href
+name "arXiv:1805.05264"
+target "https://arxiv.org/abs/1805.05264"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size footnotesize
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "ChoHu2023"
+literal "false"
+
+\end_inset
+
+ H.-T.
+\begin_inset space ~
+\end_inset
+
+Cho and B.-L.
+\begin_inset space ~
+\end_inset
+
+Hu, 
+\begin_inset CommandInset href
+LatexCommand href
+name "arXiv:2301.06325"
+target "https://arxiv.org/abs/2301.06325"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size footnotesize
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "FreidelOberfrank2026"
+literal "false"
+
+\end_inset
+
+ L.
+\begin_inset space ~
+\end_inset
+
+Freidel and R.
+\begin_inset space ~
+\end_inset
+
+Oberfrank, 
+\begin_inset CommandInset href
+LatexCommand href
+name "arXiv:2601.17849"
+target "https://arxiv.org/abs/2601.17849"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size footnotesize
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "CamposHu1998"
+literal "false"
+
+\end_inset
+
+ A.
+\begin_inset space ~
+\end_inset
+
+Campos and B.
+\begin_inset space ~
+\end_inset
+
+L.
+\begin_inset space ~
+\end_inset
+
+Hu, Phys.
+\begin_inset space \space{}
+\end_inset
+
+Rev.
+\begin_inset space \space{}
+\end_inset
+
+D 
+\series bold
+58
+\series default
+, 125021 (1998), 
+\begin_inset CommandInset href
+LatexCommand href
+name "arXiv:hep-ph/9805485"
+target "https://arxiv.org/abs/hep-ph/9805485"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size footnotesize
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "GhiglieriLaine2015"
+literal "false"
+
+\end_inset
+
+ J.
+\begin_inset space ~
+\end_inset
+
+Ghiglieri and M.
+\begin_inset space ~
+\end_inset
+
+Laine, JCAP 
+\series bold
+07
+\series default
+ (2015) 022, 
+\begin_inset CommandInset href
+LatexCommand href
+name "arXiv:1504.02569"
+target "https://arxiv.org/abs/1504.02569"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size footnotesize
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "Ghiglieri2020"
+literal "false"
+
+\end_inset
+
+ J.
+\begin_inset space ~
+\end_inset
+
+Ghiglieri, G.
+\begin_inset space ~
+\end_inset
+
+Jackson, M.
+\begin_inset space ~
+\end_inset
+
+Laine, and Y.
+\begin_inset space ~
+\end_inset
+
+Zhu, JHEP 
+\series bold
+07
+\series default
+ (2020) 092, arXiv:2004.11392.
+\end_layout
+
+\end_body
+\end_document
