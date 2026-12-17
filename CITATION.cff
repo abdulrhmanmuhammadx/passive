@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these verification scripts or Lean 4 files, please cite the accompanying manuscript."
+title: "Directional Anisotropy, Curvature-Coupling Dependence, and Vacuum-to-Thermal Regimes of Smeared Passive Tidal Curvature Fluctuations from a Quantum Scalar Field"
+authors:
+  - family-names: "[Last Name]"
+    given-names: "[First Name]"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+date-released: 2026-12-03
+license: MIT
